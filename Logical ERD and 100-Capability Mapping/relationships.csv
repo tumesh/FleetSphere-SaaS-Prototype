@@ -1,0 +1,98 @@
+Child Domain,Child Entity,Parent Domain,Parent Entity,Foreign Key,Parent to Child Cardinality
+Platform,Tenant,Platform,Organization,organization_id,1 to 0..N
+Platform,TenantMembership,Platform,Tenant,tenant_id,1 to 0..N
+Platform,TenantMembership,Platform,UserAccount,user_id,1 to 0..N
+Platform,MembershipRole,Platform,TenantMembership,membership_id,1 to 0..N
+Platform,MembershipRole,Platform,Role,role_id,1 to 0..N
+Platform,Subscription,Platform,Tenant,tenant_id,1 to 0..N
+Platform,Subscription,Platform,Plan,plan_id,1 to 0..N
+Platform,Entitlement,Platform,Plan,plan_id,1 to 0..N
+Platform,Entitlement,Platform,Module,module_id,1 to 0..N
+Platform,Invoice,Platform,Subscription,subscription_id,1 to 0..N
+Platform,Payment,Platform,Invoice,invoice_id,1 to 0..N
+Strategy & Planning,StrategicObjective,Strategy & Planning,FleetStrategy,strategy_id,1 to 0..N
+Strategy & Planning,CapacityPlan,Strategy & Planning,DemandForecast,forecast_id,1 to 0..N
+Strategy & Planning,InvestmentPlan,Strategy & Planning,FleetStrategy,strategy_id,1 to 0..N
+Strategy & Planning,FleetBudget,Strategy & Planning,InvestmentPlan,investment_id,1 to 0..N
+Strategy & Planning,SustainabilityTarget,Strategy & Planning,FleetStrategy,strategy_id,1 to 0..N
+Strategy & Planning,TechnologyRoadmap,Strategy & Planning,FleetStrategy,strategy_id,1 to 0..N
+Acquisition & Assets,FleetAsset,Acquisition & Assets,AssetCategory,category_id,1 to 0..N
+Acquisition & Assets,Vehicle,Acquisition & Assets,FleetAsset,asset_id,1 to 0..1
+Acquisition & Assets,Equipment,Acquisition & Assets,FleetAsset,asset_id,1 to 0..1
+Acquisition & Assets,Vehicle,Acquisition & Assets,VehicleModel,model_id,1 to 0..N
+Acquisition & Assets,VehicleModel,Acquisition & Assets,Manufacturer,manufacturer_id,1 to 0..N
+Acquisition & Assets,Acquisition,Acquisition & Assets,PurchaseOrder,po_id,1 to 0..N
+Acquisition & Assets,Acquisition,Acquisition & Assets,FleetAsset,asset_id,1 to 0..N
+Acquisition & Assets,AssetAssignment,Acquisition & Assets,FleetAsset,asset_id,1 to 0..N
+Acquisition & Assets,AssetValuation,Acquisition & Assets,FleetAsset,asset_id,1 to 0..N
+Acquisition & Assets,AssetDisposal,Acquisition & Assets,FleetAsset,asset_id,1 to 0..1
+Operations & Dispatch,DispatchOrder,Operations & Dispatch,DispatchRequest,request_id,1 to 0..N
+Operations & Dispatch,DispatchAssignment,Operations & Dispatch,DispatchOrder,order_id,1 to 0..N
+Operations & Dispatch,Trip,Operations & Dispatch,DispatchAssignment,assignment_id,1 to 0..N
+Operations & Dispatch,Trip,Operations & Dispatch,Route,route_id,1 to 0..N
+Operations & Dispatch,RouteStop,Operations & Dispatch,Route,route_id,1 to 1..N
+Operations & Dispatch,GeofenceEvent,Operations & Dispatch,Geofence,geofence_id,1 to 0..N
+Maintenance & Reliability,MaintenanceSchedule,Maintenance & Reliability,MaintenancePlan,plan_id,1 to 0..N
+Maintenance & Reliability,WorkOrder,Maintenance & Reliability,MaintenanceSchedule,schedule_id,1 to 0..N
+Maintenance & Reliability,WorkOrderTask,Maintenance & Reliability,WorkOrder,work_order_id,1 to 1..N
+Maintenance & Reliability,InspectionResult,Maintenance & Reliability,Inspection,inspection_id,1 to 0..N
+Maintenance & Reliability,Defect,Maintenance & Reliability,InspectionResult,result_id,1 to 0..N
+Maintenance & Reliability,InventoryStock,Maintenance & Reliability,Part,part_id,1 to 0..N
+Maintenance & Reliability,PartUsage,Maintenance & Reliability,Part,part_id,1 to 0..N
+Maintenance & Reliability,PartUsage,Maintenance & Reliability,WorkOrder,work_order_id,1 to 0..N
+Driver Management & Safety,DriverLicense,Driver Management & Safety,Driver,driver_id,1 to 0..N
+Driver Management & Safety,Qualification,Driver Management & Safety,Driver,driver_id,1 to 0..N
+Driver Management & Safety,DriverAssignment,Driver Management & Safety,Driver,driver_id,1 to 0..N
+Driver Management & Safety,DutyLog,Driver Management & Safety,Driver,driver_id,1 to 0..N
+Driver Management & Safety,BehaviorEvent,Driver Management & Safety,Driver,driver_id,1 to 0..N
+Driver Management & Safety,CoachingSession,Driver Management & Safety,Driver,driver_id,1 to 0..N
+Driver Management & Safety,TrainingRecord,Driver Management & Safety,Driver,driver_id,1 to 0..N
+Driver Management & Safety,Collision,Driver Management & Safety,SafetyIncident,incident_id,1 to 0..1
+Driver Management & Safety,VideoEvidence,Driver Management & Safety,SafetyIncident,incident_id,1 to 0..N
+Driver Management & Safety,CorrectiveAction,Driver Management & Safety,SafetyIncident,incident_id,1 to 0..N
+"Fuel, Energy & Sustainability",FuelTransaction,"Fuel, Energy & Sustainability",FuelCard,fuel_card_id,1 to 0..N
+"Fuel, Energy & Sustainability",BatteryReading,"Fuel, Energy & Sustainability",EVBattery,battery_id,1 to 0..N
+"Fuel, Energy & Sustainability",ChargingSession,"Fuel, Energy & Sustainability",ChargingStation,station_id,1 to 0..N
+"Fuel, Energy & Sustainability",EmissionRecord,"Fuel, Energy & Sustainability",EmissionFactor,factor_id,1 to 0..N
+"Compliance, Risk & Governance",ComplianceObligation,"Compliance, Risk & Governance",Regulation,regulation_id,1 to 0..N
+"Compliance, Risk & Governance",ComplianceAssessment,"Compliance, Risk & Governance",ComplianceObligation,obligation_id,1 to 0..N
+"Compliance, Risk & Governance",ComplianceEvidence,"Compliance, Risk & Governance",ComplianceAssessment,assessment_id,1 to 0..N
+"Compliance, Risk & Governance",RiskAssessment,"Compliance, Risk & Governance",Risk,risk_id,1 to 0..N
+"Compliance, Risk & Governance",AuditFinding,"Compliance, Risk & Governance",Audit,audit_id,1 to 0..N
+"Compliance, Risk & Governance",InsuranceClaim,"Compliance, Risk & Governance",InsurancePolicy,policy_id,1 to 0..N
+"Compliance, Risk & Governance",PolicyAcknowledgement,"Compliance, Risk & Governance",FleetPolicy,fleet_policy_id,1 to 0..N
+Intelligence & Analytics,KPITarget,Intelligence & Analytics,KPIDefinition,kpi_id,1 to 0..N
+Intelligence & Analytics,KPIMeasurement,Intelligence & Analytics,KPIDefinition,kpi_id,1 to 0..N
+Intelligence & Analytics,PredictiveModel,Intelligence & Analytics,AnalyticsDataset,dataset_id,1 to 0..N
+Intelligence & Analytics,Prediction,Intelligence & Analytics,PredictiveModel,model_id,1 to 0..N
+Intelligence & Analytics,BenchmarkResult,Intelligence & Analytics,Benchmark,benchmark_id,1 to 0..N
+Intelligence & Analytics,DashboardWidget,Intelligence & Analytics,Dashboard,dashboard_id,1 to 0..N
+Intelligence & Analytics,DashboardWidget,Intelligence & Analytics,KPIDefinition,kpi_id,1 to 0..N
+Intelligence & Analytics,ReportRun,Intelligence & Analytics,Report,report_id,1 to 0..N
+Connected Fleet & Integration,DeviceAssignment,Connected Fleet & Integration,TelematicsDevice,device_id,1 to 0..N
+Connected Fleet & Integration,Sensor,Connected Fleet & Integration,TelematicsDevice,device_id,1 to 0..N
+Connected Fleet & Integration,SensorReading,Connected Fleet & Integration,Sensor,sensor_id,1 to 0..N
+Connected Fleet & Integration,TelemetryEvent,Connected Fleet & Integration,TelematicsDevice,device_id,1 to 0..N
+Connected Fleet & Integration,TwinState,Connected Fleet & Integration,DigitalTwin,twin_id,1 to 0..N
+Connected Fleet & Integration,IntegrationJob,Connected Fleet & Integration,IntegrationConnection,connection_id,1 to 0..N
+Connected Fleet & Integration,DataMapping,Connected Fleet & Integration,IntegrationConnection,connection_id,1 to 0..N
+Connected Fleet & Integration,WorkflowRun,Connected Fleet & Integration,WorkflowDefinition,workflow_id,1 to 0..N
+Financial & Commercial,CostAllocation,Financial & Commercial,FleetExpense,expense_id,1 to 0..N
+Financial & Commercial,CostAllocation,Financial & Commercial,CostCenter,cost_center_id,1 to 0..N
+Financial & Commercial,LeasePayment,Financial & Commercial,Lease,lease_id,1 to 0..N
+Financial & Commercial,FleetContract,Financial & Commercial,Supplier,supplier_id,1 to 0..N
+Financial & Commercial,SupplierInvoice,Financial & Commercial,Supplier,supplier_id,1 to 0..N
+Financial & Commercial,Chargeback,Financial & Commercial,ChargebackRule,rule_id,1 to 0..N
+Financial & Commercial,Chargeback,Financial & Commercial,CostCenter,cost_center_id,1 to 0..N
+Financial & Commercial,TCOResult,Financial & Commercial,TCOModel,tco_model_id,1 to 0..N
+Shared Reference,Depot,Shared Reference,Location,location_id,1 to 0..N
+Acquisition & Assets,FleetAsset,Platform,Tenant,tenant_id,1 to 0..N
+Driver Management & Safety,Driver,Shared Reference,Person,person_id,1 to 0..N
+Operations & Dispatch,DispatchAssignment,Acquisition & Assets,Vehicle,vehicle_id,1 to 0..N
+Operations & Dispatch,DispatchAssignment,Driver Management & Safety,Driver,driver_id,1 to 0..N
+Maintenance & Reliability,WorkOrder,Acquisition & Assets,FleetAsset,asset_id,1 to 0..N
+"Fuel, Energy & Sustainability",FuelTransaction,Acquisition & Assets,Vehicle,vehicle_id,1 to 0..N
+Connected Fleet & Integration,DeviceAssignment,Acquisition & Assets,Vehicle,vehicle_id,1 to 0..N
+Connected Fleet & Integration,DigitalTwin,Acquisition & Assets,FleetAsset,asset_id,1 to 0..N
+Financial & Commercial,FleetExpense,Acquisition & Assets,FleetAsset,asset_id,1 to 0..N
+"Compliance, Risk & Governance",InsurancePolicy,Acquisition & Assets,Vehicle,vehicle_id,1 to 0..N

@@ -1,20 +1,706 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>FleetSphere | Client Portal & Capability Modules</title><style>
-:root{font-family:Inter,ui-sans-serif,system-ui,Arial;color:#1c3047;background:#f3f7fb}*{box-sizing:border-box}body{margin:0}button,input,select{font:inherit}button{cursor:pointer}a{color:inherit;text-decoration:none}.app{display:flex;min-height:100vh}.sidebar{width:265px;background:#10283f;color:#c4d6e6;flex-shrink:0;padding:22px 14px;position:sticky;top:0;height:100vh;overflow:auto}.brand{font-size:24px;font-weight:850;color:white;margin:3px 12px 20px}.brand span{color:#48d4b1}.side-label{font-size:11px;text-transform:uppercase;letter-spacing:1.4px;margin:24px 12px 9px;color:#8eacc5}.navbtn{display:flex;gap:10px;align-items:center;width:100%;padding:11px 13px;background:transparent;border:0;border-radius:10px;color:#c6d9ea;text-align:left;font-size:13px}.navbtn:hover,.navbtn.active{background:#254b63;color:#fff}.navbtn .count{margin-left:auto;font-size:11px;color:#9fbfd2}.main{min-width:0;flex:1}.top{background:white;border-bottom:1px solid #e2eaf2;display:flex;align-items:center;justify-content:space-between;padding:19px 32px;gap:12px;flex-wrap:wrap}.content{max-width:1500px;margin:auto;padding:30px 32px}.eyebrow{color:#0b8b7c;text-transform:uppercase;letter-spacing:1.5px;font-size:12px;font-weight:800}h1{font-size:30px;letter-spacing:-.8px;margin:7px 0}h2{font-size:21px;letter-spacing:-.5px}h3{font-size:16px;margin:0 0 9px}p{color:#687c91;line-height:1.6}.small{font-size:12px}.muted{color:#75869a}.row{display:flex;align-items:center;gap:12px;flex-wrap:wrap}.between{justify-content:space-between}.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:15px}.grid.three{grid-template-columns:repeat(3,minmax(0,1fr))}.grid.two{grid-template-columns:repeat(2,minmax(0,1fr))}.card{background:white;border:1px solid #e0e8f0;border-radius:16px;padding:20px;box-shadow:0 5px 22px #0d304609}.section{margin-top:26px}.stat{font-size:29px;font-weight:850;margin-top:12px}.pill{display:inline-block;background:#e4f8f1;color:#087a63;padding:6px 10px;border-radius:18px;font-size:12px;font-weight:750}.pill.gold{background:#fff1d9;color:#926100}.pill.blue{background:#e7f0ff;color:#3262a5}.btn{background:#0b8279;color:white;border:0;padding:11px 15px;border-radius:10px;font-weight:750}.btn.secondary{background:#e8f0f6;color:#22435c}.btn:hover{filter:brightness(.94)}input,select{background:white;border:1px solid #c9d6e2;border-radius:9px;padding:11px;color:#20374e;max-width:100%}input:focus,select:focus,button:focus-visible{outline:3px solid #78e2cc;outline-offset:2px}.search{width:min(390px,100%)}.module-card{cursor:pointer;text-align:left;width:100%;border:1px solid #e0e8f0;transition:transform .15s}.module-card:hover{transform:translateY(-2px);border-color:#6cc8b7}.module-card .num{font-size:12px;color:#8a9aab}.module-card h3{margin:10px 0}.tablewrap{background:white;border:1px solid #e2eaf2;border-radius:14px;overflow:auto}table{border-collapse:collapse;width:100%;text-align:left;font-size:13px}th,td{padding:14px 16px;border-bottom:1px solid #edf1f5}th{background:#f8fafc;color:#728399;font-size:12px}tr:last-child td{border-bottom:0}.field{display:flex;flex-direction:column;gap:6px;font-weight:700;font-size:13px}.field input,.field select{width:100%}.form{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.notice{background:#e9f9f2;border:1px solid #a9e2d0;color:#086d56;border-radius:10px;padding:12px 16px;margin:16px 0}.chart{display:flex;gap:12px;align-items:end;height:150px;padding-bottom:23px}.bar{flex:1;background:linear-gradient(#38c7aa,#147e88);border-radius:7px 7px 0 0;position:relative}.bar span{position:absolute;bottom:-20px;left:50%;transform:translateX(-50%);font-size:11px;color:#74889b}.hidden{display:none!important}.empty{padding:24px}.back{background:none;border:0;color:#0c8078;padding:0;font-weight:800}.progress{height:9px;background:#e7eef4;border-radius:8px;overflow:hidden}.progress span{display:block;height:100%;background:#20ae91}.module-detail{border-left:5px solid #13aa90}.mini-actions{display:flex;gap:8px;flex-wrap:wrap}.mini-actions button{font-size:12px}.foot{margin:30px 0;color:#8392a2;font-size:12px}@media(max-width:1100px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.grid.three{grid-template-columns:repeat(2,minmax(0,1fr))}.sidebar{width:225px}}@media(max-width:700px){.app{display:block}.sidebar{position:relative;width:100%;height:auto;max-height:260px}.content{padding:19px}.top{padding:15px}.grid,.grid.three,.grid.two,.form{grid-template-columns:1fr}.brand{margin-bottom:7px}}
-</style></head><body><div class="app"><aside class="sidebar"><div class="brand">Fleet<span>Sphere</span></div><div class="side-label">Workspace</div><button class="navbtn active" data-nav="home">◫ &nbsp; Client Overview</button><button class="navbtn" data-nav="subscription">▣ &nbsp; Subscriptions & Users</button><button class="navbtn" data-nav="catalog">▥ &nbsp; All Capability Modules <span class="count">100</span></button><div class="side-label">Fleet Domains</div><div id="sideDomains"></div><div class="side-label">Quick links</div><button class="navbtn" data-nav="records">☷ &nbsp; Sample Records</button><p class="small" style="margin:25px 12px;color:#8eaabd">Prototype only. No live accounts, billing, telemetry or tenant isolation.</p></aside><div class="main"><header class="top"><div><b id="topTitle">Client Portal</b><br><span class="muted small">Northstar Utilities · Demo tenant</span></div><div class="row"><span class="pill">Business · Demo</span><button class="btn secondary" id="resetDemo">Reset sample data</button></div></header><main class="content"><div id="notice" class="hidden" role="status" aria-live="polite"></div><section id="home" data-view><div class="eyebrow">Welcome to FleetSphere</div><h1>Fleet Operations Workspace</h1><p>Manage your SaaS subscription and explore all 100 fleet management capabilities through interactive sample module screens.</p><div class="grid section"><div class="card"><div class="muted">Business domains</div><div class="stat">10</div><span class="pill blue">Configured</span></div><div class="card"><div class="muted">Capability modules</div><div class="stat">100</div><span class="pill">Demo catalogue</span></div><div class="card"><div class="muted">Sample records</div><div class="stat" id="homeRecords">0</div><span class="pill blue">Local data</span></div><div class="card"><div class="muted">Subscription</div><div class="stat" id="homePlan">Business</div><span class="pill gold">Simulated</span></div></div><div class="section"><h2>Explore the 10 domains</h2><div id="homeDomains" class="grid three"></div></div><div class="section grid two"><div class="card"><h2>Fleet value stream ecosystem</h2><p>Plan → Acquire → Operate → Maintain → Manage Drivers → Optimize Fuel → Ensure Compliance → Analyze → Connect → Manage Financials.</p><button class="btn" data-go="catalog">Explore all capabilities</button></div><div class="card"><h2>Sample operational trend</h2><p class="small">Illustrative values, not live telemetry.</p><div class="chart"><div class="bar" style="height:42%"><span>Jul</span></div><div class="bar" style="height:61%"><span>Aug</span></div><div class="bar" style="height:54%"><span>Sep</span></div><div class="bar" style="height:72%"><span>Oct</span></div><div class="bar" style="height:66%"><span>Nov</span></div><div class="bar" style="height:84%"><span>Dec</span></div></div></div></div></section><section id="subscription" data-view class="hidden"><div class="eyebrow">Client administration</div><h1>Subscriptions & Users</h1><p>Manage tenant information, demo subscriptions and sample user invitations.</p><div class="grid three section"><div class="card"><h3>Starter</h3><p>Core assets and maintenance.</p><button class="btn secondary" data-plan="Starter">Select Starter</button></div><div class="card"><h3>Professional</h3><p>Operations, safety and reporting.</p><button class="btn secondary" data-plan="Professional">Select Professional</button></div><div class="card"><h3>Business</h3><p>All domain catalogue entries.</p><button class="btn" data-plan="Business">Select Business</button></div></div><div class="card section"><h2>Invite user</h2><form id="inviteForm" class="form"><label class="field">Name<input name="name" required placeholder="Full name"></label><label class="field">Email<input name="email" type="email" required placeholder="name@example.com"></label><label class="field">Role<select name="role"><option>Viewer</option><option>Fleet Manager</option><option>Tenant Admin</option></select></label><div><button class="btn">Add demo user</button></div></form></div><div class="tablewrap section"><table><thead><tr><th>User</th><th>Email</th><th>Role</th><th>Status</th></tr></thead><tbody id="usersTable"></tbody></table></div></section><section id="catalog" data-view class="hidden"><div class="eyebrow">Modular application architecture</div><h1>Fleet Management Capability Modules</h1><p>Each of the 100 catalogue entries opens its own sample UI, KPIs, records, and create-record workflow. These are UI prototypes, not fully implemented business functions.</p><div class="row section"><input id="search" class="search" placeholder="Search modules or ID" aria-label="Search capability modules"><select id="groupFilter" aria-label="Filter by domain"><option value="">All 10 domains</option></select><span class="pill blue" id="resultCount">100 modules</span></div><div id="moduleGrid" class="grid three section"></div></section><section id="detail" data-view class="hidden"><button class="back" id="backBtn">← Back to capabilities</button><div class="section"><span class="eyebrow" id="detailGroup"></span><h1 id="detailName"></h1><p id="detailIntro"></p></div><div class="grid section"><div class="card"><span class="muted">Demo records</span><div class="stat" id="detailTotal"></div><span class="pill blue">Module data</span></div><div class="card"><span class="muted">Open / active</span><div class="stat" id="detailActive"></div><span class="pill">Sample KPI</span></div><div class="card"><span class="muted">Completed</span><div class="stat" id="detailDone"></div><span class="pill">Sample KPI</span></div><div class="card"><span class="muted">Module status</span><div class="stat" style="font-size:22px">UI Prototype</div><span class="pill gold">Not production</span></div></div><div class="grid two section"><div class="card module-detail"><h2 id="sampleTitle">Sample module workflow</h2><p id="sampleDescription"></p><div class="progress"><span style="width:67%"></span></div><p class="small">Illustrative completion indicator</p></div><div class="card"><h2>Quick actions</h2><p>Use the controls below to create and update sample records in this capability.</p><div class="mini-actions"><button class="btn secondary" id="seedModule">Load sample records</button><button class="btn secondary" id="exportModule">Export CSV</button></div></div></div><div class="section"><h2>Module records</h2><div class="tablewrap"><table><thead><tr><th>Reference</th><th>Record / Activity</th><th>Owner</th><th>Status</th><th>Action</th></tr></thead><tbody id="detailRows"></tbody></table></div></div><div class="card section"><h2>Create a module record</h2><form id="recordForm" class="form"><label class="field">Record / activity<input name="title" required maxlength="100" placeholder="Describe the activity"></label><label class="field">Owner<input name="owner" required maxlength="60" placeholder="Fleet Operations"></label><label class="field">Status<select name="status"><option>Open</option><option>In Progress</option><option>Completed</option></select></label><div><button class="btn">Add record</button></div></form><p class="small">Data is stored only in your browser. No real operational action occurs.</p></div></section><section id="records" data-view class="hidden"><div class="eyebrow">Demonstration data</div><h1>Sample Records Across Modules</h1><p>View sample activity stored in this browser across the 100 capability screens.</p><div class="tablewrap section"><table><thead><tr><th>Module</th><th>Activity</th><th>Owner</th><th>Status</th></tr></thead><tbody id="allRows"></tbody></table></div></section><div class="foot">FleetSphere prototype · Sample UI content and illustrative data only · 10 domains / 100 catalogue modules</div></main></div></div><script>
-const modules=[{"id": 1, "name": "Fleet Strategy Management", "group": "Strategy & Planning", "groupId": 0, "icon": "◎"}, {"id": 2, "name": "Fleet Demand Planning", "group": "Strategy & Planning", "groupId": 0, "icon": "◎"}, {"id": 3, "name": "Fleet Capacity Planning", "group": "Strategy & Planning", "groupId": 0, "icon": "◎"}, {"id": 4, "name": "Fleet Investment Planning", "group": "Strategy & Planning", "groupId": 0, "icon": "◎"}, {"id": 5, "name": "Fleet Budget Management", "group": "Strategy & Planning", "groupId": 0, "icon": "◎"}, {"id": 6, "name": "Fleet Lifecycle Planning", "group": "Strategy & Planning", "groupId": 0, "icon": "◎"}, {"id": 7, "name": "Fleet Sustainability Planning", "group": "Strategy & Planning", "groupId": 0, "icon": "◎"}, {"id": 8, "name": "Fleet Technology Planning", "group": "Strategy & Planning", "groupId": 0, "icon": "◎"}, {"id": 9, "name": "Vehicle Procurement", "group": "Acquisition & Assets", "groupId": 1, "icon": "▣"}, {"id": 10, "name": "Equipment Procurement", "group": "Acquisition & Assets", "groupId": 1, "icon": "▣"}, {"id": 11, "name": "Vehicle Onboarding", "group": "Acquisition & Assets", "groupId": 1, "icon": "▣"}, {"id": 12, "name": "Fleet Asset Registration", "group": "Acquisition & Assets", "groupId": 1, "icon": "▣"}, {"id": 13, "name": "Vehicle Configuration Management", "group": "Acquisition & Assets", "groupId": 1, "icon": "▣"}, {"id": 14, "name": "Vehicle Assignment Management", "group": "Acquisition & Assets", "groupId": 1, "icon": "▣"}, {"id": 15, "name": "Fleet Asset Lifecycle Management", "group": "Acquisition & Assets", "groupId": 1, "icon": "▣"}, {"id": 16, "name": "Fleet Replacement Management", "group": "Acquisition & Assets", "groupId": 1, "icon": "▣"}, {"id": 17, "name": "Fleet Disposal Management", "group": "Acquisition & Assets", "groupId": 1, "icon": "▣"}, {"id": 18, "name": "Fleet Asset Valuation", "group": "Acquisition & Assets", "groupId": 1, "icon": "▣"}, {"id": 19, "name": "Fleet Operations Management", "group": "Operations & Dispatch", "groupId": 2, "icon": "➤"}, {"id": 20, "name": "Vehicle Dispatch Management", "group": "Operations & Dispatch", "groupId": 2, "icon": "➤"}, {"id": 21, "name": "Route Planning and Optimization", "group": "Operations & Dispatch", "groupId": 2, "icon": "➤"}, {"id": 22, "name": "Vehicle Scheduling", "group": "Operations & Dispatch", "groupId": 2, "icon": "➤"}, {"id": 23, "name": "Real-Time Fleet Monitoring", "group": "Operations & Dispatch", "groupId": 2, "icon": "➤"}, {"id": 24, "name": "Vehicle Location Tracking", "group": "Operations & Dispatch", "groupId": 2, "icon": "➤"}, {"id": 25, "name": "Geofencing Management", "group": "Operations & Dispatch", "groupId": 2, "icon": "➤"}, {"id": 26, "name": "Trip Management", "group": "Operations & Dispatch", "groupId": 2, "icon": "➤"}, {"id": 27, "name": "Fleet Utilization Management", "group": "Operations & Dispatch", "groupId": 2, "icon": "➤"}, {"id": 28, "name": "Fleet Availability Management", "group": "Operations & Dispatch", "groupId": 2, "icon": "➤"}, {"id": 29, "name": "Mobile Workforce Coordination", "group": "Operations & Dispatch", "groupId": 2, "icon": "➤"}, {"id": 30, "name": "Fleet Productivity Optimization", "group": "Operations & Dispatch", "groupId": 2, "icon": "➤"}, {"id": 31, "name": "Preventive Maintenance Management", "group": "Maintenance & Reliability", "groupId": 3, "icon": "⚙"}, {"id": 32, "name": "Predictive Maintenance Management", "group": "Maintenance & Reliability", "groupId": 3, "icon": "⚙"}, {"id": 33, "name": "Corrective Maintenance Management", "group": "Maintenance & Reliability", "groupId": 3, "icon": "⚙"}, {"id": 34, "name": "Vehicle Inspection Management", "group": "Maintenance & Reliability", "groupId": 3, "icon": "⚙"}, {"id": 35, "name": "Maintenance Work Order Management", "group": "Maintenance & Reliability", "groupId": 3, "icon": "⚙"}, {"id": 36, "name": "Vehicle Diagnostics Management", "group": "Maintenance & Reliability", "groupId": 3, "icon": "⚙"}, {"id": 37, "name": "Maintenance Scheduling", "group": "Maintenance & Reliability", "groupId": 3, "icon": "⚙"}, {"id": 38, "name": "Parts and Inventory Management", "group": "Maintenance & Reliability", "groupId": 3, "icon": "⚙"}, {"id": 39, "name": "Maintenance Cost Management", "group": "Maintenance & Reliability", "groupId": 3, "icon": "⚙"}, {"id": 40, "name": "Warranty Management", "group": "Maintenance & Reliability", "groupId": 3, "icon": "⚙"}, {"id": 41, "name": "Vehicle Reliability Management", "group": "Maintenance & Reliability", "groupId": 3, "icon": "⚙"}, {"id": 42, "name": "Breakdown and Roadside Assistance Management", "group": "Maintenance & Reliability", "groupId": 3, "icon": "⚙"}, {"id": 43, "name": "Driver Lifecycle Management", "group": "Driver Management & Safety", "groupId": 4, "icon": "◈"}, {"id": 44, "name": "Driver Qualification Management", "group": "Driver Management & Safety", "groupId": 4, "icon": "◈"}, {"id": 45, "name": "Driver Assignment Management", "group": "Driver Management & Safety", "groupId": 4, "icon": "◈"}, {"id": 46, "name": "Driver Behavior Monitoring", "group": "Driver Management & Safety", "groupId": 4, "icon": "◈"}, {"id": 47, "name": "Driver Safety Management", "group": "Driver Management & Safety", "groupId": 4, "icon": "◈"}, {"id": 48, "name": "Driver Coaching and Training", "group": "Driver Management & Safety", "groupId": 4, "icon": "◈"}, {"id": 49, "name": "Driver Performance Monitoring", "group": "Driver Management & Safety", "groupId": 4, "icon": "◈"}, {"id": 50, "name": "Fatigue and Hours-of-Service Management", "group": "Driver Management & Safety", "groupId": 4, "icon": "◈"}, {"id": 51, "name": "Driver Incident Management", "group": "Driver Management & Safety", "groupId": 4, "icon": "◈"}, {"id": 52, "name": "Driver Recognition and Incentive Management", "group": "Driver Management & Safety", "groupId": 4, "icon": "◈"}, {"id": 53, "name": "Video Safety Monitoring", "group": "Driver Management & Safety", "groupId": 4, "icon": "◈"}, {"id": 54, "name": "Collision Detection and Response", "group": "Driver Management & Safety", "groupId": 4, "icon": "◈"}, {"id": 55, "name": "Fuel Consumption Management", "group": "Fuel, Energy & Sustainability", "groupId": 5, "icon": "◉"}, {"id": 56, "name": "Fuel Cost Management", "group": "Fuel, Energy & Sustainability", "groupId": 5, "icon": "◉"}, {"id": 57, "name": "Fuel Card Management", "group": "Fuel, Energy & Sustainability", "groupId": 5, "icon": "◉"}, {"id": 58, "name": "Fuel Fraud Detection", "group": "Fuel, Energy & Sustainability", "groupId": 5, "icon": "◉"}, {"id": 59, "name": "Idling Management", "group": "Fuel, Energy & Sustainability", "groupId": 5, "icon": "◉"}, {"id": 60, "name": "Fleet Emissions Management", "group": "Fuel, Energy & Sustainability", "groupId": 5, "icon": "◉"}, {"id": 61, "name": "Fleet Electrification Management", "group": "Fuel, Energy & Sustainability", "groupId": 5, "icon": "◉"}, {"id": 62, "name": "EV Charging Management", "group": "Fuel, Energy & Sustainability", "groupId": 5, "icon": "◉"}, {"id": 63, "name": "EV Battery Health Management", "group": "Fuel, Energy & Sustainability", "groupId": 5, "icon": "◉"}, {"id": 64, "name": "Energy Efficiency Optimization", "group": "Fuel, Energy & Sustainability", "groupId": 5, "icon": "◉"}, {"id": 65, "name": "Fleet Regulatory Compliance Management", "group": "Compliance, Risk & Governance", "groupId": 6, "icon": "◆"}, {"id": 66, "name": "Electronic Logging Device Management", "group": "Compliance, Risk & Governance", "groupId": 6, "icon": "◆"}, {"id": 67, "name": "Vehicle Certification Management", "group": "Compliance, Risk & Governance", "groupId": 6, "icon": "◆"}, {"id": 68, "name": "Fleet Insurance Management", "group": "Compliance, Risk & Governance", "groupId": 6, "icon": "◆"}, {"id": 69, "name": "Fleet Risk Management", "group": "Compliance, Risk & Governance", "groupId": 6, "icon": "◆"}, {"id": 70, "name": "Fleet Audit Management", "group": "Compliance, Risk & Governance", "groupId": 6, "icon": "◆"}, {"id": 71, "name": "Incident Investigation Management", "group": "Compliance, Risk & Governance", "groupId": 6, "icon": "◆"}, {"id": 72, "name": "Claims Management", "group": "Compliance, Risk & Governance", "groupId": 6, "icon": "◆"}, {"id": 73, "name": "Fleet Policy Management", "group": "Compliance, Risk & Governance", "groupId": 6, "icon": "◆"}, {"id": 74, "name": "Fleet Data Governance", "group": "Compliance, Risk & Governance", "groupId": 6, "icon": "◆"}, {"id": 75, "name": "Fleet Performance Analytics", "group": "Intelligence & Analytics", "groupId": 7, "icon": "▥"}, {"id": 76, "name": "Fleet KPI Management", "group": "Intelligence & Analytics", "groupId": 7, "icon": "▥"}, {"id": 77, "name": "Fleet Cost Analytics", "group": "Intelligence & Analytics", "groupId": 7, "icon": "▥"}, {"id": 78, "name": "Vehicle Utilization Analytics", "group": "Intelligence & Analytics", "groupId": 7, "icon": "▥"}, {"id": 79, "name": "Driver Safety Analytics", "group": "Intelligence & Analytics", "groupId": 7, "icon": "▥"}, {"id": 80, "name": "Maintenance Analytics", "group": "Intelligence & Analytics", "groupId": 7, "icon": "▥"}, {"id": 81, "name": "Predictive Fleet Analytics", "group": "Intelligence & Analytics", "groupId": 7, "icon": "▥"}, {"id": 82, "name": "Fleet Benchmarking", "group": "Intelligence & Analytics", "groupId": 7, "icon": "▥"}, {"id": 83, "name": "Fleet Reporting Management", "group": "Intelligence & Analytics", "groupId": 7, "icon": "▥"}, {"id": 84, "name": "Fleet Decision Intelligence", "group": "Intelligence & Analytics", "groupId": 7, "icon": "▥"}, {"id": 85, "name": "Vehicle Telematics Management", "group": "Connected Fleet & Integration", "groupId": 8, "icon": "⌘"}, {"id": 86, "name": "IoT Device Management", "group": "Connected Fleet & Integration", "groupId": 8, "icon": "⌘"}, {"id": 87, "name": "Fleet Data Integration", "group": "Connected Fleet & Integration", "groupId": 8, "icon": "⌘"}, {"id": 88, "name": "Fleet API Management", "group": "Connected Fleet & Integration", "groupId": 8, "icon": "⌘"}, {"id": 89, "name": "Fleet Digital Twin Management", "group": "Connected Fleet & Integration", "groupId": 8, "icon": "⌘"}, {"id": 90, "name": "Fleet Event Monitoring", "group": "Connected Fleet & Integration", "groupId": 8, "icon": "⌘"}, {"id": 91, "name": "Fleet Automation Management", "group": "Connected Fleet & Integration", "groupId": 8, "icon": "⌘"}, {"id": 92, "name": "Fleet Data Platform Management", "group": "Connected Fleet & Integration", "groupId": 8, "icon": "⌘"}, {"id": 93, "name": "Fleet Total Cost of Ownership Management", "group": "Financial & Commercial", "groupId": 9, "icon": "◫"}, {"id": 94, "name": "Fleet Leasing Management", "group": "Financial & Commercial", "groupId": 9, "icon": "◫"}, {"id": 95, "name": "Fleet Contract Management", "group": "Financial & Commercial", "groupId": 9, "icon": "◫"}, {"id": 96, "name": "Fleet Vendor Management", "group": "Financial & Commercial", "groupId": 9, "icon": "◫"}, {"id": 97, "name": "Fleet Expense Management", "group": "Financial & Commercial", "groupId": 9, "icon": "◫"}, {"id": 98, "name": "Fleet Chargeback Management", "group": "Financial & Commercial", "groupId": 9, "icon": "◫"}, {"id": 99, "name": "Fleet Financial Reporting", "group": "Financial & Commercial", "groupId": 9, "icon": "◫"}, {"id": 100, "name": "Fleet Investment Optimization", "group": "Financial & Commercial", "groupId": 9, "icon": "◫"}];const groups=[{"name": "Strategy & Planning", "count": 8, "icon": "◎"}, {"name": "Acquisition & Assets", "count": 10, "icon": "▣"}, {"name": "Operations & Dispatch", "count": 12, "icon": "➤"}, {"name": "Maintenance & Reliability", "count": 12, "icon": "⚙"}, {"name": "Driver Management & Safety", "count": 12, "icon": "◈"}, {"name": "Fuel, Energy & Sustainability", "count": 10, "icon": "◉"}, {"name": "Compliance, Risk & Governance", "count": 10, "icon": "◆"}, {"name": "Intelligence & Analytics", "count": 10, "icon": "▥"}, {"name": "Connected Fleet & Integration", "count": 8, "icon": "⌘"}, {"name": "Financial & Commercial", "count": 8, "icon": "◫"}];
-const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];const escapeHTML=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const defaults={plan:'Business',users:[{name:'Alex Morgan',email:'alex@northstar.example',role:'Tenant Admin',status:'Active'},{name:'Jordan Lee',email:'jordan@northstar.example',role:'Fleet Manager',status:'Active'}],records:{}};let state;try{state=JSON.parse(localStorage.getItem('fleetsphere-portal-v2'))||structuredClone(defaults)}catch(e){state=structuredClone(defaults)}let current=1;function save(){localStorage.setItem('fleetsphere-portal-v2',JSON.stringify(state))}
-const seedTitles=[['Review fleet targets','Update planning assumptions','Approve next-quarter roadmap'],['Register new asset','Validate equipment specifications','Review replacement schedule'],['Review dispatch queue','Optimize route assignments','Confirm vehicle availability'],['Schedule inspection','Review service work order','Close maintenance exception'],['Review driver qualifications','Assign safety coaching','Investigate safety event'],['Analyze fuel consumption','Review EV charging plan','Validate emissions report'],['Review compliance checklist','Investigate policy exception','Prepare audit evidence'],['Refresh performance dashboard','Review KPI exceptions','Publish monthly insights'],['Validate telematics feed','Review integration status','Resolve device alert'],['Review fleet expenditure','Reconcile vendor invoice','Approve cost allocation']];
-function seed(id){let m=modules[id-1];if(!state.records[id])state.records[id]=seedTitles[m.groupId].map((title,i)=>({ref:'FS-'+String(id).padStart(3,'0')+'-'+(i+1),title: title+(i===0?' · '+m.name:''),owner:['Fleet Operations','Service Manager','Business Analyst'][i],status:['Open','In Progress','Completed'][i]}))}
-function note(text){let n=$('#notice');n.textContent=text;n.classList.remove('hidden');n.className='notice';window.scrollTo({top:0,behavior:'smooth'})}
-function show(view){$$('[data-view]').forEach(x=>x.classList.toggle('hidden',x.id!==view));$$('[data-nav]').forEach(x=>x.classList.toggle('active',x.dataset.nav===view));$('#topTitle').textContent={home:'Client Portal',subscription:'Subscriptions & Users',catalog:'Capability Modules',detail:'Module Workspace',records:'Sample Records'}[view]||'FleetSphere';$('#notice').classList.add('hidden');if(view==='home')renderHome();if(view==='subscription')renderUsers();if(view==='catalog')renderCatalog();if(view==='records')renderAll();window.scrollTo(0,0)}
-function openModule(id){current=id;seed(id);save();let m=modules[id-1];$('#detailGroup').textContent='Module '+id+' / 100 · '+m.group;$('#detailName').textContent=m.name;$('#detailIntro').textContent='Sample workspace for '+m.name.toLowerCase()+'. Review representative records, track workflow status and create demo activities.';$('#sampleTitle').textContent=m.name+' workflow';$('#sampleDescription').textContent=seedTitles[m.groupId].join(' → ')+'. This example illustrates how the capability could be implemented as an operational SaaS module.';show('detail');renderDetail()}
-function renderDetail(){let r=state.records[current]||[];$('#detailTotal').textContent=r.length;$('#detailActive').textContent=r.filter(x=>x.status!=='Completed').length;$('#detailDone').textContent=r.filter(x=>x.status==='Completed').length;$('#detailRows').innerHTML=r.map((x,i)=>`<tr><td>${escapeHTML(x.ref)}</td><td>${escapeHTML(x.title)}</td><td>${escapeHTML(x.owner)}</td><td><span class="pill ${x.status==='Completed'?'':'gold'}">${escapeHTML(x.status)}</span></td><td><button class="btn secondary" data-complete="${i}" ${x.status==='Completed'?'disabled':''}>Complete</button></td></tr>`).join('');$$('[data-complete]').forEach(b=>b.addEventListener('click',()=>{state.records[current][+b.dataset.complete].status='Completed';save();renderDetail();note('Sample record marked complete.')}))}
-function renderHome(){$('#homePlan').textContent=state.plan;$('#homeRecords').textContent=Object.values(state.records).reduce((s,a)=>s+a.length,0);$('#homeDomains').innerHTML=groups.map((g,i)=>`<button class="card module-card" data-group="${i}"><span class="pill blue">${g.icon} Domain ${i+1}</span><h3>${escapeHTML(g.name)}</h3><p>${g.count} modules · Explore sample UIs</p></button>`).join('');$$('#homeDomains [data-group]').forEach(b=>b.addEventListener('click',()=>goGroup(+b.dataset.group)))}
-function renderCatalog(){let q=$('#search').value.trim().toLowerCase(),g=$('#groupFilter').value;let filtered=modules.filter(m=>(!g||m.groupId===+g)&&(m.name+' '+m.group+' '+m.id).toLowerCase().includes(q));$('#resultCount').textContent=filtered.length+' modules';$('#moduleGrid').innerHTML=filtered.map(m=>`<button class="card module-card" data-module="${m.id}"><span class="num">MODULE ${String(m.id).padStart(3,'0')}</span><h3>${escapeHTML(m.name)}</h3><p class="small">${escapeHTML(m.group)}</p><span class="pill blue">Open sample UI →</span></button>`).join('')||'<div class="card">No matching modules.</div>';$$('[data-module]').forEach(b=>b.addEventListener('click',()=>openModule(+b.dataset.module)))}
-function goGroup(i){$('#groupFilter').value=String(i);$('#search').value='';show('catalog')}
-function renderUsers(){$('#usersTable').innerHTML=state.users.map(u=>`<tr><td>${escapeHTML(u.name)}</td><td>${escapeHTML(u.email)}</td><td>${escapeHTML(u.role)}</td><td>${escapeHTML(u.status)}</td></tr>`).join('')}
-function renderAll(){let all=Object.entries(state.records).flatMap(([id,arr])=>arr.map(x=>({...x,module:modules[+id-1].name})));$('#allRows').innerHTML=all.length?all.map(x=>`<tr><td>${escapeHTML(x.module)}</td><td>${escapeHTML(x.title)}</td><td>${escapeHTML(x.owner)}</td><td>${escapeHTML(x.status)}</td></tr>`).join(''):'<tr><td colspan="4">Open any capability module to load sample records.</td></tr>'}
-$('#sideDomains').innerHTML=groups.map((g,i)=>`<button class="navbtn" data-group="${i}"><span>${g.icon}</span><span>${escapeHTML(g.name)}</span><span class="count">${g.count}</span></button>`).join('');$('#groupFilter').innerHTML+='<option value="">All domains</option>'+groups.map((g,i)=>`<option value="${i}">${escapeHTML(g.name)}</option>`).join('');$('#groupFilter').querySelectorAll('option')[1].remove();$$('[data-group]').forEach(b=>b.addEventListener('click',()=>goGroup(+b.dataset.group)));$$('[data-nav]').forEach(b=>b.addEventListener('click',()=>show(b.dataset.nav)));$$('[data-go]').forEach(b=>b.addEventListener('click',()=>show(b.dataset.go)));$('#search').addEventListener('input',renderCatalog);$('#groupFilter').addEventListener('change',renderCatalog);$('#backBtn').addEventListener('click',()=>show('catalog'));
-$$('[data-plan]').forEach(b=>b.addEventListener('click',()=>{state.plan=b.dataset.plan;save();note('Demo plan changed to '+state.plan+'. No payment or entitlement change occurred.')}));$('#inviteForm').addEventListener('submit',e=>{e.preventDefault();let f=e.target,name=f.elements.name.value.trim(),email=f.elements.email.value.trim().toLowerCase();if(!name||!email||state.users.some(u=>u.email===email))return note('Enter a name and unique email.');state.users.push({name,email,role:f.elements.role.value,status:'Invited'});save();renderUsers();f.reset();note('Demo user added locally. No invitation was emailed.')});$('#recordForm').addEventListener('submit',e=>{e.preventDefault();let f=e.target,title=f.elements.title.value.trim(),owner=f.elements.owner.value.trim();if(!title||!owner)return note('Complete the record fields.');let r=state.records[current]||[];r.push({ref:'FS-'+String(current).padStart(3,'0')+'-'+(r.length+1),title,owner,status:f.elements.status.value});state.records[current]=r;save();renderDetail();f.reset();note('Demo record created in this module.')});$('#seedModule').addEventListener('click',()=>{delete state.records[current];seed(current);save();renderDetail();note('Sample module records reloaded.')});$('#exportModule').addEventListener('click',()=>{let r=state.records[current]||[];let csv=[['Reference','Activity','Owner','Status'],...r.map(x=>[x.ref,x.title,x.owner,x.status])].map(row=>row.map(x=>'"'+String(x).replaceAll('"','""')+'"').join(',')).join('\n');let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([csv],{type:'text/csv'}));a.download='fleetsphere-module-'+current+'.csv';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)});$('#resetDemo').addEventListener('click',()=>{if(confirm('Reset all sample portal data?')){localStorage.removeItem('fleetsphere-portal-v2');location.reload()}});show('home');
-</script></body></html>
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>FleetSphere | Client Portal & Capability Modules</title>
+    <style>
+        :root {
+            font-family: Inter, ui-sans-serif, system-ui, Arial;
+            color: #1c3047;
+            background: #f3f7fb
+        }
+
+        * {
+            box-sizing: border-box
+        }
+
+        body {
+            margin: 0
+        }
+
+        button,
+        input,
+        select {
+            font: inherit
+        }
+
+        button {
+            cursor: pointer
+        }
+
+        a {
+            color: inherit;
+            text-decoration: none
+        }
+
+        .app {
+            display: flex;
+            min-height: 100vh
+        }
+
+        .sidebar {
+            width: 265px;
+            background: #10283f;
+            color: #c4d6e6;
+            flex-shrink: 0;
+            padding: 22px 14px;
+            position: sticky;
+            top: 0;
+            height: 100vh;
+            overflow: auto
+        }
+
+        .brand {
+            font-size: 24px;
+            font-weight: 850;
+            color: white;
+            margin: 3px 12px 20px
+        }
+
+        .brand span {
+            color: #48d4b1
+        }
+
+        .side-label {
+            font-size: 11px;
+            text-transform: uppercase;
+            letter-spacing: 1.4px;
+            margin: 24px 12px 9px;
+            color: #8eacc5
+        }
+
+        .navbtn {
+            display: flex;
+            gap: 10px;
+            align-items: center;
+            width: 100%;
+            padding: 11px 13px;
+            background: transparent;
+            border: 0;
+            border-radius: 10px;
+            color: #c6d9ea;
+            text-align: left;
+            font-size: 13px
+        }
+
+        .navbtn:hover,
+        .navbtn.active {
+            background: #254b63;
+            color: #fff
+        }
+
+        .navbtn .count {
+            margin-left: auto;
+            font-size: 11px;
+            color: #9fbfd2
+        }
+
+        .main {
+            min-width: 0;
+            flex: 1
+        }
+
+        .top {
+            background: white;
+            border-bottom: 1px solid #e2eaf2;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 19px 32px;
+            gap: 12px;
+            flex-wrap: wrap
+        }
+
+        .content {
+            max-width: 1500px;
+            margin: auto;
+            padding: 30px 32px
+        }
+
+        .eyebrow {
+            color: #0b8b7c;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            font-size: 12px;
+            font-weight: 800
+        }
+
+        h1 {
+            font-size: 30px;
+            letter-spacing: -.8px;
+            margin: 7px 0
+        }
+
+        h2 {
+            font-size: 21px;
+            letter-spacing: -.5px
+        }
+
+        h3 {
+            font-size: 16px;
+            margin: 0 0 9px
+        }
+
+        p {
+            color: #687c91;
+            line-height: 1.6
+        }
+
+        .small {
+            font-size: 12px
+        }
+
+        .muted {
+            color: #75869a
+        }
+
+        .row {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            flex-wrap: wrap
+        }
+
+        .between {
+            justify-content: space-between
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+            gap: 15px
+        }
+
+        .grid.three {
+            grid-template-columns: repeat(3, minmax(0, 1fr))
+        }
+
+        .grid.two {
+            grid-template-columns: repeat(2, minmax(0, 1fr))
+        }
+
+        .card {
+            background: white;
+            border: 1px solid #e0e8f0;
+            border-radius: 16px;
+            padding: 20px;
+            box-shadow: 0 5px 22px #0d304609
+        }
+
+        .section {
+            margin-top: 26px
+        }
+
+        .stat {
+            font-size: 29px;
+            font-weight: 850;
+            margin-top: 12px
+        }
+
+        .pill {
+            display: inline-block;
+            background: #e4f8f1;
+            color: #087a63;
+            padding: 6px 10px;
+            border-radius: 18px;
+            font-size: 12px;
+            font-weight: 750
+        }
+
+        .pill.gold {
+            background: #fff1d9;
+            color: #926100
+        }
+
+        .pill.blue {
+            background: #e7f0ff;
+            color: #3262a5
+        }
+
+        .btn {
+            background: #0b8279;
+            color: white;
+            border: 0;
+            padding: 11px 15px;
+            border-radius: 10px;
+            font-weight: 750
+        }
+
+        .btn.secondary {
+            background: #e8f0f6;
+            color: #22435c
+        }
+
+        .btn:hover {
+            filter: brightness(.94)
+        }
+
+        input,
+        select {
+            background: white;
+            border: 1px solid #c9d6e2;
+            border-radius: 9px;
+            padding: 11px;
+            color: #20374e;
+            max-width: 100%
+        }
+
+        input:focus,
+        select:focus,
+        button:focus-visible {
+            outline: 3px solid #78e2cc;
+            outline-offset: 2px
+        }
+
+        .search {
+            width: min(390px, 100%)
+        }
+
+        .module-card {
+            cursor: pointer;
+            text-align: left;
+            width: 100%;
+            border: 1px solid #e0e8f0;
+            transition: transform .15s
+        }
+
+        .module-card:hover {
+            transform: translateY(-2px);
+            border-color: #6cc8b7
+        }
+
+        .module-card .num {
+            font-size: 12px;
+            color: #8a9aab
+        }
+
+        .module-card h3 {
+            margin: 10px 0
+        }
+
+        .tablewrap {
+            background: white;
+            border: 1px solid #e2eaf2;
+            border-radius: 14px;
+            overflow: auto
+        }
+
+        table {
+            border-collapse: collapse;
+            width: 100%;
+            text-align: left;
+            font-size: 13px
+        }
+
+        th,
+        td {
+            padding: 14px 16px;
+            border-bottom: 1px solid #edf1f5
+        }
+
+        th {
+            background: #f8fafc;
+            color: #728399;
+            font-size: 12px
+        }
+
+        tr:last-child td {
+            border-bottom: 0
+        }
+
+        .field {
+            display: flex;
+            flex-direction: column;
+            gap: 6px;
+            font-weight: 700;
+            font-size: 13px
+        }
+
+        .field input,
+        .field select {
+            width: 100%
+        }
+
+        .form {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 14px
+        }
+
+        .notice {
+            background: #e9f9f2;
+            border: 1px solid #a9e2d0;
+            color: #086d56;
+            border-radius: 10px;
+            padding: 12px 16px;
+            margin: 16px 0
+        }
+
+        .chart {
+            display: flex;
+            gap: 12px;
+            align-items: end;
+            height: 150px;
+            padding-bottom: 23px
+        }
+
+        .bar {
+            flex: 1;
+            background: linear-gradient(#38c7aa, #147e88);
+            border-radius: 7px 7px 0 0;
+            position: relative
+        }
+
+        .bar span {
+            position: absolute;
+            bottom: -20px;
+            left: 50%;
+            transform: translateX(-50%);
+            font-size: 11px;
+            color: #74889b
+        }
+
+        .hidden {
+            display: none !important
+        }
+
+        .empty {
+            padding: 24px
+        }
+
+        .back {
+            background: none;
+            border: 0;
+            color: #0c8078;
+            padding: 0;
+            font-weight: 800
+        }
+
+        .progress {
+            height: 9px;
+            background: #e7eef4;
+            border-radius: 8px;
+            overflow: hidden
+        }
+
+        .progress span {
+            display: block;
+            height: 100%;
+            background: #20ae91
+        }
+
+        .module-detail {
+            border-left: 5px solid #13aa90
+        }
+
+        .mini-actions {
+            display: flex;
+            gap: 8px;
+            flex-wrap: wrap
+        }
+
+        .mini-actions button {
+            font-size: 12px
+        }
+
+        .foot {
+            margin: 30px 0;
+            color: #8392a2;
+            font-size: 12px
+        }
+
+        @media(max-width:1100px) {
+            .grid {
+                grid-template-columns: repeat(2, minmax(0, 1fr))
+            }
+
+            .grid.three {
+                grid-template-columns: repeat(2, minmax(0, 1fr))
+            }
+
+            .sidebar {
+                width: 225px
+            }
+        }
+
+        @media(max-width:700px) {
+            .app {
+                display: block
+            }
+
+            .sidebar {
+                position: relative;
+                width: 100%;
+                height: auto;
+                max-height: 260px
+            }
+
+            .content {
+                padding: 19px
+            }
+
+            .top {
+                padding: 15px
+            }
+
+            .grid,
+            .grid.three,
+            .grid.two,
+            .form {
+                grid-template-columns: 1fr
+            }
+
+            .brand {
+                margin-bottom: 7px
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="app">
+        <aside class="sidebar">
+            <div class="brand">Fleet<span>Sphere</span></div>
+            <div class="side-label">Workspace</div><button class="navbtn active" data-nav="home">◫ &nbsp; Client
+                Overview</button><button class="navbtn" data-nav="subscription">▣ &nbsp; Subscriptions &
+                Users</button><button class="navbtn" data-nav="catalog">▥ &nbsp; All Capability Modules <span
+                    class="count">100</span></button>
+            <div class="side-label">Fleet Domains</div>
+            <div id="sideDomains"></div>
+            <div class="side-label">Quick links</div><button class="navbtn" data-nav="records">☷ &nbsp; Sample
+                Records</button>
+            <p class="small" style="margin:25px 12px;color:#8eaabd">Prototype only. No live accounts, billing, telemetry
+                or tenant isolation.</p>
+        </aside>
+        <div class="main">
+            <header class="top">
+                <div><b id="topTitle">Client Portal</b><br><span class="muted small">Northstar Utilities · Demo
+                        tenant</span></div>
+                <div class="row"><span class="pill">Business · Demo</span><button class="btn secondary"
+                        id="resetDemo">Reset sample data</button></div>
+            </header>
+            <main class="content">
+                <div id="notice" class="hidden" role="status" aria-live="polite"></div>
+                <section id="home" data-view>
+                    <div class="eyebrow">Welcome to FleetSphere</div>
+                    <h1>Fleet Operations Workspace</h1>
+                    <p>Manage your SaaS subscription and explore all 100 fleet management capabilities through
+                        interactive sample module screens.</p>
+                    <div class="grid section">
+                        <div class="card">
+                            <div class="muted">Business domains</div>
+                            <div class="stat">10</div><span class="pill blue">Configured</span>
+                        </div>
+                        <div class="card">
+                            <div class="muted">Capability modules</div>
+                            <div class="stat">100</div><span class="pill">Demo catalogue</span>
+                        </div>
+                        <div class="card">
+                            <div class="muted">Sample records</div>
+                            <div class="stat" id="homeRecords">0</div><span class="pill blue">Local data</span>
+                        </div>
+                        <div class="card">
+                            <div class="muted">Subscription</div>
+                            <div class="stat" id="homePlan">Business</div><span class="pill gold">Simulated</span>
+                        </div>
+                    </div>
+                    <div class="section">
+                        <h2>Explore the 10 domains</h2>
+                        <div id="homeDomains" class="grid three"></div>
+                    </div>
+                    <div class="section grid two">
+                        <div class="card">
+                            <h2>Fleet value stream ecosystem</h2>
+                            <p>Plan → Acquire → Operate → Maintain → Manage Drivers → Optimize Fuel → Ensure Compliance
+                                → Analyze → Connect → Manage Financials.</p><button class="btn"
+                                data-go="catalog">Explore all capabilities</button>
+                        </div>
+                        <div class="card">
+                            <h2>Sample operational trend</h2>
+                            <p class="small">Illustrative values, not live telemetry.</p>
+                            <div class="chart">
+                                <div class="bar" style="height:42%"><span>Jul</span></div>
+                                <div class="bar" style="height:61%"><span>Aug</span></div>
+                                <div class="bar" style="height:54%"><span>Sep</span></div>
+                                <div class="bar" style="height:72%"><span>Oct</span></div>
+                                <div class="bar" style="height:66%"><span>Nov</span></div>
+                                <div class="bar" style="height:84%"><span>Dec</span></div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+                <section id="subscription" data-view class="hidden">
+                    <div class="eyebrow">Client administration</div>
+                    <h1>Subscriptions & Users</h1>
+                    <p>Manage tenant information, demo subscriptions and sample user invitations.</p>
+                    <div class="grid three section">
+                        <div class="card">
+                            <h3>Starter</h3>
+                            <p>Core assets and maintenance.</p><button class="btn secondary" data-plan="Starter">Select
+                                Starter</button>
+                        </div>
+                        <div class="card">
+                            <h3>Professional</h3>
+                            <p>Operations, safety and reporting.</p><button class="btn secondary"
+                                data-plan="Professional">Select Professional</button>
+                        </div>
+                        <div class="card">
+                            <h3>Business</h3>
+                            <p>All domain catalogue entries.</p><button class="btn" data-plan="Business">Select
+                                Business</button>
+                        </div>
+                    </div>
+                    <div class="card section">
+                        <h2>Invite user</h2>
+                        <form id="inviteForm" class="form"><label class="field">Name<input name="name" required
+                                    placeholder="Full name"></label><label class="field">Email<input name="email"
+                                    type="email" required placeholder="name@example.com"></label><label
+                                class="field">Role<select name="role">
+                                    <option>Viewer</option>
+                                    <option>Fleet Manager</option>
+                                    <option>Tenant Admin</option>
+                                </select></label>
+                            <div><button class="btn">Add demo user</button></div>
+                        </form>
+                    </div>
+                    <div class="tablewrap section">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>User</th>
+                                    <th>Email</th>
+                                    <th>Role</th>
+                                    <th>Status</th>
+                                </tr>
+                            </thead>
+                            <tbody id="usersTable"></tbody>
+                        </table>
+                    </div>
+                </section>
+                <section id="catalog" data-view class="hidden">
+                    <div class="eyebrow">Modular application architecture</div>
+                    <h1>Fleet Management Capability Modules</h1>
+                    <p>Each of the 100 catalogue entries opens its own sample UI, KPIs, records, and create-record
+                        workflow. These are UI prototypes, not fully implemented business functions.</p>
+                    <div class="row section"><input id="search" class="search" placeholder="Search modules or ID"
+                            aria-label="Search capability modules"><select id="groupFilter"
+                            aria-label="Filter by domain">
+                            <option value="">All 10 domains</option>
+                        </select><span class="pill blue" id="resultCount">100 modules</span></div>
+                    <div id="moduleGrid" class="grid three section"></div>
+                </section>
+                <section id="detail" data-view class="hidden"><button class="back" id="backBtn">← Back to
+                        capabilities</button>
+                    <div class="section"><span class="eyebrow" id="detailGroup"></span>
+                        <h1 id="detailName"></h1>
+                        <p id="detailIntro"></p>
+                    </div>
+                    <div class="grid section">
+                        <div class="card"><span class="muted">Demo records</span>
+                            <div class="stat" id="detailTotal"></div><span class="pill blue">Module data</span>
+                        </div>
+                        <div class="card"><span class="muted">Open / active</span>
+                            <div class="stat" id="detailActive"></div><span class="pill">Sample KPI</span>
+                        </div>
+                        <div class="card"><span class="muted">Completed</span>
+                            <div class="stat" id="detailDone"></div><span class="pill">Sample KPI</span>
+                        </div>
+                        <div class="card"><span class="muted">Module status</span>
+                            <div class="stat" style="font-size:22px">UI Prototype</div><span class="pill gold">Not
+                                production</span>
+                        </div>
+                    </div>
+                    <div class="grid two section">
+                        <div class="card module-detail">
+                            <h2 id="sampleTitle">Sample module workflow</h2>
+                            <p id="sampleDescription"></p>
+                            <div class="progress"><span style="width:67%"></span></div>
+                            <p class="small">Illustrative completion indicator</p>
+                        </div>
+                        <div class="card">
+                            <h2>Quick actions</h2>
+                            <p>Use the controls below to create and update sample records in this capability.</p>
+                            <div class="mini-actions"><button class="btn secondary" id="seedModule">Load sample
+                                    records</button><button class="btn secondary" id="exportModule">Export CSV</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="section">
+                        <h2>Module records</h2>
+                        <div class="tablewrap">
+                            <table>
+                                <thead>
+                                    <tr>
+                                        <th>Reference</th>
+                                        <th>Record / Activity</th>
+                                        <th>Owner</th>
+                                        <th>Status</th>
+                                        <th>Action</th>
+                                    </tr>
+                                </thead>
+                                <tbody id="detailRows"></tbody>
+                            </table>
+                        </div>
+                    </div>
+                    <div class="card section">
+                        <h2>Create a module record</h2>
+                        <form id="recordForm" class="form"><label class="field">Record / activity<input name="title"
+                                    required maxlength="100" placeholder="Describe the activity"></label><label
+                                class="field">Owner<input name="owner" required maxlength="60"
+                                    placeholder="Fleet Operations"></label><label class="field">Status<select
+                                    name="status">
+                                    <option>Open</option>
+                                    <option>In Progress</option>
+                                    <option>Completed</option>
+                                </select></label>
+                            <div><button class="btn">Add record</button></div>
+                        </form>
+                        <p class="small">Data is stored only in your browser. No real operational action occurs.</p>
+                    </div>
+                </section>
+                <section id="records" data-view class="hidden">
+                    <div class="eyebrow">Demonstration data</div>
+                    <h1>Sample Records Across Modules</h1>
+                    <p>View sample activity stored in this browser across the 100 capability screens.</p>
+                    <div class="tablewrap section">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>Module</th>
+                                    <th>Activity</th>
+                                    <th>Owner</th>
+                                    <th>Status</th>
+                                </tr>
+                            </thead>
+                            <tbody id="allRows"></tbody>
+                        </table>
+                    </div>
+                </section>
+                <div class="foot">FleetSphere prototype · Sample UI content and illustrative data only · 10 domains /
+                    100 catalogue modules</div>
+            </main>
+        </div>
+    </div>
+    <script>
+        const modules = [{"id": 1, "name": "Fleet Strategy Management", "group": "Strategy & Planning", "groupId": 0, "icon": "◎"}, {"id": 2, "name": "Fleet Demand Planning", "group": "Strategy & Planning", "groupId": 0, "icon": "◎"}, {"id": 3, "name": "Fleet Capacity Planning", "group": "Strategy & Planning", "groupId": 0, "icon": "◎"}, {"id": 4, "name": "Fleet Investment Planning", "group": "Strategy & Planning", "groupId": 0, "icon": "◎"}, {"id": 5, "name": "Fleet Budget Management", "group": "Strategy & Planning", "groupId": 0, "icon": "◎"}, {"id": 6, "name": "Fleet Lifecycle Planning", "group": "Strategy & Planning", "groupId": 0, "icon": "◎"}, {"id": 7, "name": "Fleet Sustainability Planning", "group": "Strategy & Planning", "groupId": 0, "icon": "◎"}, {"id": 8, "name": "Fleet Technology Planning", "group": "Strategy & Planning", "groupId": 0, "icon": "◎"}, {"id": 9, "name": "Vehicle Procurement", "group": "Acquisition & Assets", "groupId": 1, "icon": "▣"}, {"id": 10, "name": "Equipment Procurement", "group": "Acquisition & Assets", "groupId": 1, "icon": "▣"}, {"id": 11, "name": "Vehicle Onboarding", "group": "Acquisition & Assets", "groupId": 1, "icon": "▣"}, {"id": 12, "name": "Fleet Asset Registration", "group": "Acquisition & Assets", "groupId": 1, "icon": "▣"}, {"id": 13, "name": "Vehicle Configuration Management", "group": "Acquisition & Assets", "groupId": 1, "icon": "▣"}, {"id": 14, "name": "Vehicle Assignment Management", "group": "Acquisition & Assets", "groupId": 1, "icon": "▣"}, {"id": 15, "name": "Fleet Asset Lifecycle Management", "group": "Acquisition & Assets", "groupId": 1, "icon": "▣"}, {"id": 16, "name": "Fleet Replacement Management", "group": "Acquisition & Assets", "groupId": 1, "icon": "▣"}, {"id": 17, "name": "Fleet Disposal Management", "group": "Acquisition & Assets", "groupId": 1, "icon": "▣"}, {"id": 18, "name": "Fleet Asset Valuation", "group": "Acquisition & Assets", "groupId": 1, "icon": "▣"}, {"id": 19, "name": "Fleet Operations Management", "group": "Operations & Dispatch", "groupId": 2, "icon": "➤"}, {"id": 20, "name": "Vehicle Dispatch Management", "group": "Operations & Dispatch", "groupId": 2, "icon": "➤"}, {"id": 21, "name": "Route Planning and Optimization", "group": "Operations & Dispatch", "groupId": 2, "icon": "➤"}, {"id": 22, "name": "Vehicle Scheduling", "group": "Operations & Dispatch", "groupId": 2, "icon": "➤"}, {"id": 23, "name": "Real-Time Fleet Monitoring", "group": "Operations & Dispatch", "groupId": 2, "icon": "➤"}, {"id": 24, "name": "Vehicle Location Tracking", "group": "Operations & Dispatch", "groupId": 2, "icon": "➤"}, {"id": 25, "name": "Geofencing Management", "group": "Operations & Dispatch", "groupId": 2, "icon": "➤"}, {"id": 26, "name": "Trip Management", "group": "Operations & Dispatch", "groupId": 2, "icon": "➤"}, {"id": 27, "name": "Fleet Utilization Management", "group": "Operations & Dispatch", "groupId": 2, "icon": "➤"}, {"id": 28, "name": "Fleet Availability Management", "group": "Operations & Dispatch", "groupId": 2, "icon": "➤"}, {"id": 29, "name": "Mobile Workforce Coordination", "group": "Operations & Dispatch", "groupId": 2, "icon": "➤"}, {"id": 30, "name": "Fleet Productivity Optimization", "group": "Operations & Dispatch", "groupId": 2, "icon": "➤"}, {"id": 31, "name": "Preventive Maintenance Management", "group": "Maintenance & Reliability", "groupId": 3, "icon": "⚙"}, {"id": 32, "name": "Predictive Maintenance Management", "group": "Maintenance & Reliability", "groupId": 3, "icon": "⚙"}, {"id": 33, "name": "Corrective Maintenance Management", "group": "Maintenance & Reliability", "groupId": 3, "icon": "⚙"}, {"id": 34, "name": "Vehicle Inspection Management", "group": "Maintenance & Reliability", "groupId": 3, "icon": "⚙"}, {"id": 35, "name": "Maintenance Work Order Management", "group": "Maintenance & Reliability", "groupId": 3, "icon": "⚙"}, {"id": 36, "name": "Vehicle Diagnostics Management", "group": "Maintenance & Reliability", "groupId": 3, "icon": "⚙"}, {"id": 37, "name": "Maintenance Scheduling", "group": "Maintenance & Reliability", "groupId": 3, "icon": "⚙"}, {"id": 38, "name": "Parts and Inventory Management", "group": "Maintenance & Reliability", "groupId": 3, "icon": "⚙"}, {"id": 39, "name": "Maintenance Cost Management", "group": "Maintenance & Reliability", "groupId": 3, "icon": "⚙"}, {"id": 40, "name": "Warranty Management", "group": "Maintenance & Reliability", "groupId": 3, "icon": "⚙"}, {"id": 41, "name": "Vehicle Reliability Management", "group": "Maintenance & Reliability", "groupId": 3, "icon": "⚙"}, {"id": 42, "name": "Breakdown and Roadside Assistance Management", "group": "Maintenance & Reliability", "groupId": 3, "icon": "⚙"}, {"id": 43, "name": "Driver Lifecycle Management", "group": "Driver Management & Safety", "groupId": 4, "icon": "◈"}, {"id": 44, "name": "Driver Qualification Management", "group": "Driver Management & Safety", "groupId": 4, "icon": "◈"}, {"id": 45, "name": "Driver Assignment Management", "group": "Driver Management & Safety", "groupId": 4, "icon": "◈"}, {"id": 46, "name": "Driver Behavior Monitoring", "group": "Driver Management & Safety", "groupId": 4, "icon": "◈"}, {"id": 47, "name": "Driver Safety Management", "group": "Driver Management & Safety", "groupId": 4, "icon": "◈"}, {"id": 48, "name": "Driver Coaching and Training", "group": "Driver Management & Safety", "groupId": 4, "icon": "◈"}, {"id": 49, "name": "Driver Performance Monitoring", "group": "Driver Management & Safety", "groupId": 4, "icon": "◈"}, {"id": 50, "name": "Fatigue and Hours-of-Service Management", "group": "Driver Management & Safety", "groupId": 4, "icon": "◈"}, {"id": 51, "name": "Driver Incident Management", "group": "Driver Management & Safety", "groupId": 4, "icon": "◈"}, {"id": 52, "name": "Driver Recognition and Incentive Management", "group": "Driver Management & Safety", "groupId": 4, "icon": "◈"}, {"id": 53, "name": "Video Safety Monitoring", "group": "Driver Management & Safety", "groupId": 4, "icon": "◈"}, {"id": 54, "name": "Collision Detection and Response", "group": "Driver Management & Safety", "groupId": 4, "icon": "◈"}, {"id": 55, "name": "Fuel Consumption Management", "group": "Fuel, Energy & Sustainability", "groupId": 5, "icon": "◉"}, {"id": 56, "name": "Fuel Cost Management", "group": "Fuel, Energy & Sustainability", "groupId": 5, "icon": "◉"}, {"id": 57, "name": "Fuel Card Management", "group": "Fuel, Energy & Sustainability", "groupId": 5, "icon": "◉"}, {"id": 58, "name": "Fuel Fraud Detection", "group": "Fuel, Energy & Sustainability", "groupId": 5, "icon": "◉"}, {"id": 59, "name": "Idling Management", "group": "Fuel, Energy & Sustainability", "groupId": 5, "icon": "◉"}, {"id": 60, "name": "Fleet Emissions Management", "group": "Fuel, Energy & Sustainability", "groupId": 5, "icon": "◉"}, {"id": 61, "name": "Fleet Electrification Management", "group": "Fuel, Energy & Sustainability", "groupId": 5, "icon": "◉"}, {"id": 62, "name": "EV Charging Management", "group": "Fuel, Energy & Sustainability", "groupId": 5, "icon": "◉"}, {"id": 63, "name": "EV Battery Health Management", "group": "Fuel, Energy & Sustainability", "groupId": 5, "icon": "◉"}, {"id": 64, "name": "Energy Efficiency Optimization", "group": "Fuel, Energy & Sustainability", "groupId": 5, "icon": "◉"}, {"id": 65, "name": "Fleet Regulatory Compliance Management", "group": "Compliance, Risk & Governance", "groupId": 6, "icon": "◆"}, {"id": 66, "name": "Electronic Logging Device Management", "group": "Compliance, Risk & Governance", "groupId": 6, "icon": "◆"}, {"id": 67, "name": "Vehicle Certification Management", "group": "Compliance, Risk & Governance", "groupId": 6, "icon": "◆"}, {"id": 68, "name": "Fleet Insurance Management", "group": "Compliance, Risk & Governance", "groupId": 6, "icon": "◆"}, {"id": 69, "name": "Fleet Risk Management", "group": "Compliance, Risk & Governance", "groupId": 6, "icon": "◆"}, {"id": 70, "name": "Fleet Audit Management", "group": "Compliance, Risk & Governance", "groupId": 6, "icon": "◆"}, {"id": 71, "name": "Incident Investigation Management", "group": "Compliance, Risk & Governance", "groupId": 6, "icon": "◆"}, {"id": 72, "name": "Claims Management", "group": "Compliance, Risk & Governance", "groupId": 6, "icon": "◆"}, {"id": 73, "name": "Fleet Policy Management", "group": "Compliance, Risk & Governance", "groupId": 6, "icon": "◆"}, {"id": 74, "name": "Fleet Data Governance", "group": "Compliance, Risk & Governance", "groupId": 6, "icon": "◆"}, {"id": 75, "name": "Fleet Performance Analytics", "group": "Intelligence & Analytics", "groupId": 7, "icon": "▥"}, {"id": 76, "name": "Fleet KPI Management", "group": "Intelligence & Analytics", "groupId": 7, "icon": "▥"}, {"id": 77, "name": "Fleet Cost Analytics", "group": "Intelligence & Analytics", "groupId": 7, "icon": "▥"}, {"id": 78, "name": "Vehicle Utilization Analytics", "group": "Intelligence & Analytics", "groupId": 7, "icon": "▥"}, {"id": 79, "name": "Driver Safety Analytics", "group": "Intelligence & Analytics", "groupId": 7, "icon": "▥"}, {"id": 80, "name": "Maintenance Analytics", "group": "Intelligence & Analytics", "groupId": 7, "icon": "▥"}, {"id": 81, "name": "Predictive Fleet Analytics", "group": "Intelligence & Analytics", "groupId": 7, "icon": "▥"}, {"id": 82, "name": "Fleet Benchmarking", "group": "Intelligence & Analytics", "groupId": 7, "icon": "▥"}, {"id": 83, "name": "Fleet Reporting Management", "group": "Intelligence & Analytics", "groupId": 7, "icon": "▥"}, {"id": 84, "name": "Fleet Decision Intelligence", "group": "Intelligence & Analytics", "groupId": 7, "icon": "▥"}, {"id": 85, "name": "Vehicle Telematics Management", "group": "Connected Fleet & Integration", "groupId": 8, "icon": "⌘"}, {"id": 86, "name": "IoT Device Management", "group": "Connected Fleet & Integration", "groupId": 8, "icon": "⌘"}, {"id": 87, "name": "Fleet Data Integration", "group": "Connected Fleet & Integration", "groupId": 8, "icon": "⌘"}, {"id": 88, "name": "Fleet API Management", "group": "Connected Fleet & Integration", "groupId": 8, "icon": "⌘"}, {"id": 89, "name": "Fleet Digital Twin Management", "group": "Connected Fleet & Integration", "groupId": 8, "icon": "⌘"}, {"id": 90, "name": "Fleet Event Monitoring", "group": "Connected Fleet & Integration", "groupId": 8, "icon": "⌘"}, {"id": 91, "name": "Fleet Automation Management", "group": "Connected Fleet & Integration", "groupId": 8, "icon": "⌘"}, {"id": 92, "name": "Fleet Data Platform Management", "group": "Connected Fleet & Integration", "groupId": 8, "icon": "⌘"}, {"id": 93, "name": "Fleet Total Cost of Ownership Management", "group": "Financial & Commercial", "groupId": 9, "icon": "◫"}, {"id": 94, "name": "Fleet Leasing Management", "group": "Financial & Commercial", "groupId": 9, "icon": "◫"}, {"id": 95, "name": "Fleet Contract Management", "group": "Financial & Commercial", "groupId": 9, "icon": "◫"}, {"id": 96, "name": "Fleet Vendor Management", "group": "Financial & Commercial", "groupId": 9, "icon": "◫"}, {"id": 97, "name": "Fleet Expense Management", "group": "Financial & Commercial", "groupId": 9, "icon": "◫"}, {"id": 98, "name": "Fleet Chargeback Management", "group": "Financial & Commercial", "groupId": 9, "icon": "◫"}, {"id": 99, "name": "Fleet Financial Reporting", "group": "Financial & Commercial", "groupId": 9, "icon": "◫"}, {"id": 100, "name": "Fleet Investment Optimization", "group": "Financial & Commercial", "groupId": 9, "icon": "◫"}]; const groups = [{"name": "Strategy & Planning", "count": 8, "icon": "◎"}, {"name": "Acquisition & Assets", "count": 10, "icon": "▣"}, {"name": "Operations & Dispatch", "count": 12, "icon": "➤"}, {"name": "Maintenance & Reliability", "count": 12, "icon": "⚙"}, {"name": "Driver Management & Safety", "count": 12, "icon": "◈"}, {"name": "Fuel, Energy & Sustainability", "count": 10, "icon": "◉"}, {"name": "Compliance, Risk & Governance", "count": 10, "icon": "◆"}, {"name": "Intelligence & Analytics", "count": 10, "icon": "▥"}, {"name": "Connected Fleet & Integration", "count": 8, "icon": "⌘"}, {"name": "Financial & Commercial", "count": 8, "icon": "◫"}];
+        const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)]; const escapeHTML = s => String(s).replace(/[&<>"']/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'}[c]));
+        const defaults = {plan: 'Business', users: [{name: 'Alex Morgan', email: 'alex@northstar.example', role: 'Tenant Admin', status: 'Active'}, {name: 'Jordan Lee', email: 'jordan@northstar.example', role: 'Fleet Manager', status: 'Active'}], records: {}}; let state; try {state = JSON.parse(localStorage.getItem('fleetsphere-portal-v2')) || structuredClone(defaults)} catch (e) {state = structuredClone(defaults)} let current = 1; function save() {localStorage.setItem('fleetsphere-portal-v2', JSON.stringify(state))}
+        const seedTitles = [['Review fleet targets', 'Update planning assumptions', 'Approve next-quarter roadmap'], ['Register new asset', 'Validate equipment specifications', 'Review replacement schedule'], ['Review dispatch queue', 'Optimize route assignments', 'Confirm vehicle availability'], ['Schedule inspection', 'Review service work order', 'Close maintenance exception'], ['Review driver qualifications', 'Assign safety coaching', 'Investigate safety event'], ['Analyze fuel consumption', 'Review EV charging plan', 'Validate emissions report'], ['Review compliance checklist', 'Investigate policy exception', 'Prepare audit evidence'], ['Refresh performance dashboard', 'Review KPI exceptions', 'Publish monthly insights'], ['Validate telematics feed', 'Review integration status', 'Resolve device alert'], ['Review fleet expenditure', 'Reconcile vendor invoice', 'Approve cost allocation']];
+        function seed(id) {let m = modules[id - 1]; if (!state.records[id]) state.records[id] = seedTitles[m.groupId].map((title, i) => ({ref: 'FS-' + String(id).padStart(3, '0') + '-' + (i + 1), title: title + (i === 0 ? ' · ' + m.name : ''), owner: ['Fleet Operations', 'Service Manager', 'Business Analyst'][i], status: ['Open', 'In Progress', 'Completed'][i]}))}
+        function note(text) {let n = $('#notice'); n.textContent = text; n.classList.remove('hidden'); n.className = 'notice'; window.scrollTo({top: 0, behavior: 'smooth'})}
+        function show(view) {$$('[data-view]').forEach(x => x.classList.toggle('hidden', x.id !== view)); $$('[data-nav]').forEach(x => x.classList.toggle('active', x.dataset.nav === view)); $('#topTitle').textContent = {home: 'Client Portal', subscription: 'Subscriptions & Users', catalog: 'Capability Modules', detail: 'Module Workspace', records: 'Sample Records'}[view] || 'FleetSphere'; $('#notice').classList.add('hidden'); if (view === 'home') renderHome(); if (view === 'subscription') renderUsers(); if (view === 'catalog') renderCatalog(); if (view === 'records') renderAll(); window.scrollTo(0, 0)}
+        function openModule(id) {current = id; seed(id); save(); let m = modules[id - 1]; $('#detailGroup').textContent = 'Module ' + id + ' / 100 · ' + m.group; $('#detailName').textContent = m.name; $('#detailIntro').textContent = 'Sample workspace for ' + m.name.toLowerCase() + '. Review representative records, track workflow status and create demo activities.'; $('#sampleTitle').textContent = m.name + ' workflow'; $('#sampleDescription').textContent = seedTitles[m.groupId].join(' → ') + '. This example illustrates how the capability could be implemented as an operational SaaS module.'; show('detail'); renderDetail()}
+        function renderDetail() {let r = state.records[current] || []; $('#detailTotal').textContent = r.length; $('#detailActive').textContent = r.filter(x => x.status !== 'Completed').length; $('#detailDone').textContent = r.filter(x => x.status === 'Completed').length; $('#detailRows').innerHTML = r.map((x, i) => `<tr><td>${escapeHTML(x.ref)}</td><td>${escapeHTML(x.title)}</td><td>${escapeHTML(x.owner)}</td><td><span class="pill ${x.status === 'Completed' ? '' : 'gold'}">${escapeHTML(x.status)}</span></td><td><button class="btn secondary" data-complete="${i}" ${x.status === 'Completed' ? 'disabled' : ''}>Complete</button></td></tr>`).join(''); $$('[data-complete]').forEach(b => b.addEventListener('click', () => {state.records[current][+b.dataset.complete].status = 'Completed'; save(); renderDetail(); note('Sample record marked complete.')}))}
+        function renderHome() {$('#homePlan').textContent = state.plan; $('#homeRecords').textContent = Object.values(state.records).reduce((s, a) => s + a.length, 0); $('#homeDomains').innerHTML = groups.map((g, i) => `<button class="card module-card" data-group="${i}"><span class="pill blue">${g.icon} Domain ${i + 1}</span><h3>${escapeHTML(g.name)}</h3><p>${g.count} modules · Explore sample UIs</p></button>`).join(''); $$('#homeDomains [data-group]').forEach(b => b.addEventListener('click', () => goGroup(+b.dataset.group)))}
+        function renderCatalog() {let q = $('#search').value.trim().toLowerCase(), g = $('#groupFilter').value; let filtered = modules.filter(m => (!g || m.groupId === +g) && (m.name + ' ' + m.group + ' ' + m.id).toLowerCase().includes(q)); $('#resultCount').textContent = filtered.length + ' modules'; $('#moduleGrid').innerHTML = filtered.map(m => `<button class="card module-card" data-module="${m.id}"><span class="num">MODULE ${String(m.id).padStart(3, '0')}</span><h3>${escapeHTML(m.name)}</h3><p class="small">${escapeHTML(m.group)}</p><span class="pill blue">Open sample UI →</span></button>`).join('') || '<div class="card">No matching modules.</div>'; $$('[data-module]').forEach(b => b.addEventListener('click', () => openModule(+b.dataset.module)))}
+        function goGroup(i) {$('#groupFilter').value = String(i); $('#search').value = ''; show('catalog')}
+        function renderUsers() {$('#usersTable').innerHTML = state.users.map(u => `<tr><td>${escapeHTML(u.name)}</td><td>${escapeHTML(u.email)}</td><td>${escapeHTML(u.role)}</td><td>${escapeHTML(u.status)}</td></tr>`).join('')}
+        function renderAll() {let all = Object.entries(state.records).flatMap(([id, arr]) => arr.map(x => ({...x, module: modules[+id - 1].name}))); $('#allRows').innerHTML = all.length ? all.map(x => `<tr><td>${escapeHTML(x.module)}</td><td>${escapeHTML(x.title)}</td><td>${escapeHTML(x.owner)}</td><td>${escapeHTML(x.status)}</td></tr>`).join('') : '<tr><td colspan="4">Open any capability module to load sample records.</td></tr>'}
+        $('#sideDomains').innerHTML = groups.map((g, i) => `<button class="navbtn" data-group="${i}"><span>${g.icon}</span><span>${escapeHTML(g.name)}</span><span class="count">${g.count}</span></button>`).join(''); $('#groupFilter').innerHTML += '<option value="">All domains</option>' + groups.map((g, i) => `<option value="${i}">${escapeHTML(g.name)}</option>`).join(''); $('#groupFilter').querySelectorAll('option')[1].remove(); $$('[data-group]').forEach(b => b.addEventListener('click', () => goGroup(+b.dataset.group))); $$('[data-nav]').forEach(b => b.addEventListener('click', () => show(b.dataset.nav))); $$('[data-go]').forEach(b => b.addEventListener('click', () => show(b.dataset.go))); $('#search').addEventListener('input', renderCatalog); $('#groupFilter').addEventListener('change', renderCatalog); $('#backBtn').addEventListener('click', () => show('catalog'));
+        $$('[data-plan]').forEach(b => b.addEventListener('click', () => {state.plan = b.dataset.plan; save(); note('Demo plan changed to ' + state.plan + '. No payment or entitlement change occurred.')})); $('#inviteForm').addEventListener('submit', e => {e.preventDefault(); let f = e.target, name = f.elements.name.value.trim(), email = f.elements.email.value.trim().toLowerCase(); if (!name || !email || state.users.some(u => u.email === email)) return note('Enter a name and unique email.'); state.users.push({name, email, role: f.elements.role.value, status: 'Invited'}); save(); renderUsers(); f.reset(); note('Demo user added locally. No invitation was emailed.')}); $('#recordForm').addEventListener('submit', e => {e.preventDefault(); let f = e.target, title = f.elements.title.value.trim(), owner = f.elements.owner.value.trim(); if (!title || !owner) return note('Complete the record fields.'); let r = state.records[current] || []; r.push({ref: 'FS-' + String(current).padStart(3, '0') + '-' + (r.length + 1), title, owner, status: f.elements.status.value}); state.records[current] = r; save(); renderDetail(); f.reset(); note('Demo record created in this module.')}); $('#seedModule').addEventListener('click', () => {delete state.records[current]; seed(current); save(); renderDetail(); note('Sample module records reloaded.')}); $('#exportModule').addEventListener('click', () => {let r = state.records[current] || []; let csv = [['Reference', 'Activity', 'Owner', 'Status'], ...r.map(x => [x.ref, x.title, x.owner, x.status])].map(row => row.map(x => '"' + String(x).replaceAll('"', '""') + '"').join(',')).join('\n'); let a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([csv], {type: 'text/csv'})); a.download = 'fleetsphere-module-' + current + '.csv'; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 1000)}); $('#resetDemo').addEventListener('click', () => {if (confirm('Reset all sample portal data?')) {localStorage.removeItem('fleetsphere-portal-v2'); location.reload()} }); show('home');
+    </script>
+</body>
+
+</html>

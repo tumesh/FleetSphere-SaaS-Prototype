@@ -1,0 +1,101 @@
+Capability ID,Capability,Domain,Primary Entity,Supporting Entities,SaaS / Shared Entities,Mapping Type
+1,Fleet Strategy Management,Strategy & Planning,FleetStrategy,FleetAsset; Vehicle; FleetBudget,Tenant; UserAccount; OrgUnit; Location; AuditEntry,Proposed logical design
+2,Fleet Demand Planning,Strategy & Planning,StrategicObjective,FleetAsset; Vehicle; FleetBudget,Tenant; UserAccount; OrgUnit; Location; AuditEntry,Proposed logical design
+3,Fleet Capacity Planning,Strategy & Planning,DemandForecast,FleetAsset; Vehicle; FleetBudget,Tenant; UserAccount; OrgUnit; Location; AuditEntry,Proposed logical design
+4,Fleet Investment Planning,Strategy & Planning,CapacityPlan,FleetAsset; Vehicle; FleetBudget,Tenant; UserAccount; OrgUnit; Location; AuditEntry,Proposed logical design
+5,Fleet Budget Management,Strategy & Planning,InvestmentPlan,FleetAsset; Vehicle; FleetBudget,Tenant; UserAccount; OrgUnit; Location; AuditEntry,Proposed logical design
+6,Fleet Lifecycle Planning,Strategy & Planning,FleetBudget,FleetAsset; Vehicle,Tenant; UserAccount; OrgUnit; Location; AuditEntry,Proposed logical design
+7,Fleet Sustainability Planning,Strategy & Planning,FleetStrategy,FleetAsset; Vehicle; FleetBudget,Tenant; UserAccount; OrgUnit; Location; AuditEntry,Proposed logical design
+8,Fleet Technology Planning,Strategy & Planning,TechnologyRoadmap,FleetAsset; Vehicle; FleetBudget,Tenant; UserAccount; OrgUnit; Location; AuditEntry,Proposed logical design
+9,Vehicle Procurement,Acquisition & Assets,PurchaseOrder,Vehicle; Supplier; OrgUnit,Tenant; UserAccount; OrgUnit; Location; AuditEntry,Proposed logical design
+10,Equipment Procurement,Acquisition & Assets,PurchaseOrder,Vehicle; Supplier; OrgUnit,Tenant; UserAccount; OrgUnit; Location; AuditEntry,Proposed logical design
+11,Vehicle Onboarding,Acquisition & Assets,Acquisition,Vehicle; Supplier; OrgUnit,Tenant; UserAccount; OrgUnit; Location; AuditEntry,Proposed logical design
+12,Fleet Asset Registration,Acquisition & Assets,FleetAsset,Vehicle; Supplier; OrgUnit,Tenant; UserAccount; OrgUnit; Location; AuditEntry,Proposed logical design
+13,Vehicle Configuration Management,Acquisition & Assets,Vehicle,Supplier; OrgUnit,Tenant; UserAccount; OrgUnit; Location; AuditEntry,Proposed logical design
+14,Vehicle Assignment Management,Acquisition & Assets,AssetAssignment,Vehicle; Supplier; OrgUnit,Tenant; UserAccount; OrgUnit; Location; AuditEntry,Proposed logical design
+15,Fleet Asset Lifecycle Management,Acquisition & Assets,FleetAsset,Vehicle; Supplier; OrgUnit,Tenant; UserAccount; OrgUnit; Location; AuditEntry,Proposed logical design
+16,Fleet Replacement Management,Acquisition & Assets,AssetValuation,Vehicle; Supplier; OrgUnit,Tenant; UserAccount; OrgUnit; Location; AuditEntry,Proposed logical design
+17,Fleet Disposal Management,Acquisition & Assets,AssetDisposal,Vehicle; Supplier; OrgUnit,Tenant; UserAccount; OrgUnit; Location; AuditEntry,Proposed logical design
+18,Fleet Asset Valuation,Acquisition & Assets,AssetValuation,Vehicle; Supplier; OrgUnit,Tenant; UserAccount; OrgUnit; Location; AuditEntry,Proposed logical design
+19,Fleet Operations Management,Operations & Dispatch,DispatchOrder,Vehicle; Driver; Trip,Tenant; UserAccount; OrgUnit; Location; AuditEntry,Proposed logical design
+20,Vehicle Dispatch Management,Operations & Dispatch,DispatchAssignment,Vehicle; Driver; Trip,Tenant; UserAccount; OrgUnit; Location; AuditEntry,Proposed logical design
+21,Route Planning and Optimization,Operations & Dispatch,Route,Vehicle; Driver; Trip,Tenant; UserAccount; OrgUnit; Location; AuditEntry,Proposed logical design
+22,Vehicle Scheduling,Operations & Dispatch,VehicleReservation,Vehicle; Driver; Trip,Tenant; UserAccount; OrgUnit; Location; AuditEntry,Proposed logical design
+23,Real-Time Fleet Monitoring,Operations & Dispatch,VehiclePosition,Vehicle; Driver; Trip,Tenant; UserAccount; OrgUnit; Location; AuditEntry,Proposed logical design
+24,Vehicle Location Tracking,Operations & Dispatch,VehiclePosition,Vehicle; Driver; Trip,Tenant; UserAccount; OrgUnit; Location; AuditEntry,Proposed logical design
+25,Geofencing Management,Operations & Dispatch,Geofence,Vehicle; Driver; Trip,Tenant; UserAccount; OrgUnit; Location; AuditEntry,Proposed logical design
+26,Trip Management,Operations & Dispatch,Trip,Vehicle; Driver,Tenant; UserAccount; OrgUnit; Location; AuditEntry,Proposed logical design
+27,Fleet Utilization Management,Operations & Dispatch,UtilizationRecord,Vehicle; Driver; Trip,Tenant; UserAccount; OrgUnit; Location; AuditEntry,Proposed logical design
+28,Fleet Availability Management,Operations & Dispatch,VehicleReservation,Vehicle; Driver; Trip,Tenant; UserAccount; OrgUnit; Location; AuditEntry,Proposed logical design
+29,Mobile Workforce Coordination,Operations & Dispatch,DispatchAssignment,Vehicle; Driver; Trip,Tenant; UserAccount; OrgUnit; Location; AuditEntry,Proposed logical design
+30,Fleet Productivity Optimization,Operations & Dispatch,UtilizationRecord,Vehicle; Driver; Trip,Tenant; UserAccount; OrgUnit; Location; AuditEntry,Proposed logical design
+31,Preventive Maintenance Management,Maintenance & Reliability,MaintenancePlan,FleetAsset; Part; Vehicle,Tenant; UserAccount; OrgUnit; Location; AuditEntry,Proposed logical design
+32,Predictive Maintenance Management,Maintenance & Reliability,MaintenancePlan,FleetAsset; Part; Vehicle,Tenant; UserAccount; OrgUnit; Location; AuditEntry,Proposed logical design
+33,Corrective Maintenance Management,Maintenance & Reliability,WorkOrder,FleetAsset; Part; Vehicle,Tenant; UserAccount; OrgUnit; Location; AuditEntry,Proposed logical design
+34,Vehicle Inspection Management,Maintenance & Reliability,Inspection,FleetAsset; Part; Vehicle,Tenant; UserAccount; OrgUnit; Location; AuditEntry,Proposed logical design
+35,Maintenance Work Order Management,Maintenance & Reliability,WorkOrder,FleetAsset; Part; Vehicle,Tenant; UserAccount; OrgUnit; Location; AuditEntry,Proposed logical design
+36,Vehicle Diagnostics Management,Maintenance & Reliability,DiagnosticEvent,FleetAsset; Part; Vehicle,Tenant; UserAccount; OrgUnit; Location; AuditEntry,Proposed logical design
+37,Maintenance Scheduling,Maintenance & Reliability,MaintenanceSchedule,FleetAsset; Part; Vehicle,Tenant; UserAccount; OrgUnit; Location; AuditEntry,Proposed logical design
+38,Parts and Inventory Management,Maintenance & Reliability,InventoryStock,FleetAsset; Part; Vehicle,Tenant; UserAccount; OrgUnit; Location; AuditEntry,Proposed logical design
+39,Maintenance Cost Management,Maintenance & Reliability,WorkOrder,FleetAsset; Part; Vehicle,Tenant; UserAccount; OrgUnit; Location; AuditEntry,Proposed logical design
+40,Warranty Management,Maintenance & Reliability,WorkOrder,FleetAsset; Part; Vehicle,Tenant; UserAccount; OrgUnit; Location; AuditEntry,Proposed logical design
+41,Vehicle Reliability Management,Maintenance & Reliability,FailureEvent,FleetAsset; Part; Vehicle,Tenant; UserAccount; OrgUnit; Location; AuditEntry,Proposed logical design
+42,Breakdown and Roadside Assistance Management,Maintenance & Reliability,FailureEvent,FleetAsset; Part; Vehicle,Tenant; UserAccount; OrgUnit; Location; AuditEntry,Proposed logical design
+43,Driver Lifecycle Management,Driver Management & Safety,Driver,Vehicle; Trip,Tenant; UserAccount; OrgUnit; Location; AuditEntry,Proposed logical design
+44,Driver Qualification Management,Driver Management & Safety,DriverLicense,Driver; Vehicle; Trip,Tenant; UserAccount; OrgUnit; Location; AuditEntry,Proposed logical design
+45,Driver Assignment Management,Driver Management & Safety,DriverAssignment,Driver; Vehicle; Trip,Tenant; UserAccount; OrgUnit; Location; AuditEntry,Proposed logical design
+46,Driver Behavior Monitoring,Driver Management & Safety,BehaviorEvent,Driver; Vehicle; Trip,Tenant; UserAccount; OrgUnit; Location; AuditEntry,Proposed logical design
+47,Driver Safety Management,Driver Management & Safety,SafetyIncident,Driver; Vehicle; Trip,Tenant; UserAccount; OrgUnit; Location; AuditEntry,Proposed logical design
+48,Driver Coaching and Training,Driver Management & Safety,CoachingSession,Driver; Vehicle; Trip,Tenant; UserAccount; OrgUnit; Location; AuditEntry,Proposed logical design
+49,Driver Performance Monitoring,Driver Management & Safety,BehaviorEvent,Driver; Vehicle; Trip,Tenant; UserAccount; OrgUnit; Location; AuditEntry,Proposed logical design
+50,Fatigue and Hours-of-Service Management,Driver Management & Safety,DutyLog,Driver; Vehicle; Trip,Tenant; UserAccount; OrgUnit; Location; AuditEntry,Proposed logical design
+51,Driver Incident Management,Driver Management & Safety,SafetyIncident,Driver; Vehicle; Trip,Tenant; UserAccount; OrgUnit; Location; AuditEntry,Proposed logical design
+52,Driver Recognition and Incentive Management,Driver Management & Safety,CoachingSession,Driver; Vehicle; Trip,Tenant; UserAccount; OrgUnit; Location; AuditEntry,Proposed logical design
+53,Video Safety Monitoring,Driver Management & Safety,VideoEvidence,Driver; Vehicle; Trip,Tenant; UserAccount; OrgUnit; Location; AuditEntry,Proposed logical design
+54,Collision Detection and Response,Driver Management & Safety,Collision,Driver; Vehicle; Trip,Tenant; UserAccount; OrgUnit; Location; AuditEntry,Proposed logical design
+55,Fuel Consumption Management,"Fuel, Energy & Sustainability",FuelConsumption,Vehicle; FuelTransaction; EmissionFactor,Tenant; UserAccount; OrgUnit; Location; AuditEntry,Proposed logical design
+56,Fuel Cost Management,"Fuel, Energy & Sustainability",FuelTransaction,Vehicle; EmissionFactor,Tenant; UserAccount; OrgUnit; Location; AuditEntry,Proposed logical design
+57,Fuel Card Management,"Fuel, Energy & Sustainability",FuelCard,Vehicle; FuelTransaction; EmissionFactor,Tenant; UserAccount; OrgUnit; Location; AuditEntry,Proposed logical design
+58,Fuel Fraud Detection,"Fuel, Energy & Sustainability",FuelTransaction,Vehicle; EmissionFactor,Tenant; UserAccount; OrgUnit; Location; AuditEntry,Proposed logical design
+59,Idling Management,"Fuel, Energy & Sustainability",IdlingEvent,Vehicle; FuelTransaction; EmissionFactor,Tenant; UserAccount; OrgUnit; Location; AuditEntry,Proposed logical design
+60,Fleet Emissions Management,"Fuel, Energy & Sustainability",EmissionRecord,Vehicle; FuelTransaction; EmissionFactor,Tenant; UserAccount; OrgUnit; Location; AuditEntry,Proposed logical design
+61,Fleet Electrification Management,"Fuel, Energy & Sustainability",EVBattery,Vehicle; FuelTransaction; EmissionFactor,Tenant; UserAccount; OrgUnit; Location; AuditEntry,Proposed logical design
+62,EV Charging Management,"Fuel, Energy & Sustainability",ChargingSession,Vehicle; FuelTransaction; EmissionFactor,Tenant; UserAccount; OrgUnit; Location; AuditEntry,Proposed logical design
+63,EV Battery Health Management,"Fuel, Energy & Sustainability",BatteryReading,Vehicle; FuelTransaction; EmissionFactor,Tenant; UserAccount; OrgUnit; Location; AuditEntry,Proposed logical design
+64,Energy Efficiency Optimization,"Fuel, Energy & Sustainability",EnergyConsumption,Vehicle; FuelTransaction; EmissionFactor,Tenant; UserAccount; OrgUnit; Location; AuditEntry,Proposed logical design
+65,Fleet Regulatory Compliance Management,"Compliance, Risk & Governance",ComplianceObligation,Vehicle; Driver; AuditFinding,Tenant; UserAccount; OrgUnit; Location; AuditEntry,Proposed logical design
+66,Electronic Logging Device Management,"Compliance, Risk & Governance",ComplianceAssessment,Vehicle; Driver; AuditFinding,Tenant; UserAccount; OrgUnit; Location; AuditEntry,Proposed logical design
+67,Vehicle Certification Management,"Compliance, Risk & Governance",ComplianceObligation,Vehicle; Driver; AuditFinding,Tenant; UserAccount; OrgUnit; Location; AuditEntry,Proposed logical design
+68,Fleet Insurance Management,"Compliance, Risk & Governance",InsurancePolicy,Vehicle; Driver; AuditFinding,Tenant; UserAccount; OrgUnit; Location; AuditEntry,Proposed logical design
+69,Fleet Risk Management,"Compliance, Risk & Governance",Risk,Vehicle; Driver; AuditFinding,Tenant; UserAccount; OrgUnit; Location; AuditEntry,Proposed logical design
+70,Fleet Audit Management,"Compliance, Risk & Governance",Audit,Vehicle; Driver; AuditFinding,Tenant; UserAccount; OrgUnit; Location; AuditEntry,Proposed logical design
+71,Incident Investigation Management,"Compliance, Risk & Governance",SafetyIncident,Vehicle; Driver; AuditFinding,Tenant; UserAccount; OrgUnit; Location; AuditEntry,Proposed logical design
+72,Claims Management,"Compliance, Risk & Governance",InsuranceClaim,Vehicle; Driver; AuditFinding,Tenant; UserAccount; OrgUnit; Location; AuditEntry,Proposed logical design
+73,Fleet Policy Management,"Compliance, Risk & Governance",FleetPolicy,Vehicle; Driver; AuditFinding,Tenant; UserAccount; OrgUnit; Location; AuditEntry,Proposed logical design
+74,Fleet Data Governance,"Compliance, Risk & Governance",ComplianceEvidence,Vehicle; Driver; AuditFinding,Tenant; UserAccount; OrgUnit; Location; AuditEntry,Proposed logical design
+75,Fleet Performance Analytics,Intelligence & Analytics,KPIMeasurement,AnalyticsDataset; KPIDefinition; Dashboard,Tenant; UserAccount; OrgUnit; Location; AuditEntry,Proposed logical design
+76,Fleet KPI Management,Intelligence & Analytics,KPIDefinition,AnalyticsDataset; Dashboard,Tenant; UserAccount; OrgUnit; Location; AuditEntry,Proposed logical design
+77,Fleet Cost Analytics,Intelligence & Analytics,FleetExpense,AnalyticsDataset; KPIDefinition; Dashboard,Tenant; UserAccount; OrgUnit; Location; AuditEntry,Proposed logical design
+78,Vehicle Utilization Analytics,Intelligence & Analytics,UtilizationRecord,AnalyticsDataset; KPIDefinition; Dashboard,Tenant; UserAccount; OrgUnit; Location; AuditEntry,Proposed logical design
+79,Driver Safety Analytics,Intelligence & Analytics,BehaviorEvent,AnalyticsDataset; KPIDefinition; Dashboard,Tenant; UserAccount; OrgUnit; Location; AuditEntry,Proposed logical design
+80,Maintenance Analytics,Intelligence & Analytics,WorkOrder,AnalyticsDataset; KPIDefinition; Dashboard,Tenant; UserAccount; OrgUnit; Location; AuditEntry,Proposed logical design
+81,Predictive Fleet Analytics,Intelligence & Analytics,Prediction,AnalyticsDataset; KPIDefinition; Dashboard,Tenant; UserAccount; OrgUnit; Location; AuditEntry,Proposed logical design
+82,Fleet Benchmarking,Intelligence & Analytics,BenchmarkResult,AnalyticsDataset; KPIDefinition; Dashboard,Tenant; UserAccount; OrgUnit; Location; AuditEntry,Proposed logical design
+83,Fleet Reporting Management,Intelligence & Analytics,Report,AnalyticsDataset; KPIDefinition; Dashboard,Tenant; UserAccount; OrgUnit; Location; AuditEntry,Proposed logical design
+84,Fleet Decision Intelligence,Intelligence & Analytics,Dashboard,AnalyticsDataset; KPIDefinition,Tenant; UserAccount; OrgUnit; Location; AuditEntry,Proposed logical design
+85,Vehicle Telematics Management,Connected Fleet & Integration,TelematicsDevice,Vehicle; TelemetryEvent,Tenant; UserAccount; OrgUnit; Location; AuditEntry,Proposed logical design
+86,IoT Device Management,Connected Fleet & Integration,Sensor,Vehicle; TelematicsDevice; TelemetryEvent,Tenant; UserAccount; OrgUnit; Location; AuditEntry,Proposed logical design
+87,Fleet Data Integration,Connected Fleet & Integration,IntegrationConnection,Vehicle; TelematicsDevice; TelemetryEvent,Tenant; UserAccount; OrgUnit; Location; AuditEntry,Proposed logical design
+88,Fleet API Management,Connected Fleet & Integration,APIClient,Vehicle; TelematicsDevice; TelemetryEvent,Tenant; UserAccount; OrgUnit; Location; AuditEntry,Proposed logical design
+89,Fleet Digital Twin Management,Connected Fleet & Integration,DigitalTwin,Vehicle; TelematicsDevice; TelemetryEvent,Tenant; UserAccount; OrgUnit; Location; AuditEntry,Proposed logical design
+90,Fleet Event Monitoring,Connected Fleet & Integration,TelemetryEvent,Vehicle; TelematicsDevice,Tenant; UserAccount; OrgUnit; Location; AuditEntry,Proposed logical design
+91,Fleet Automation Management,Connected Fleet & Integration,WorkflowDefinition,Vehicle; TelematicsDevice; TelemetryEvent,Tenant; UserAccount; OrgUnit; Location; AuditEntry,Proposed logical design
+92,Fleet Data Platform Management,Connected Fleet & Integration,AnalyticsDataset,Vehicle; TelematicsDevice; TelemetryEvent,Tenant; UserAccount; OrgUnit; Location; AuditEntry,Proposed logical design
+93,Fleet Total Cost of Ownership Management,Financial & Commercial,TCOResult,FleetAsset; CostCenter; Supplier,Tenant; UserAccount; OrgUnit; Location; AuditEntry,Proposed logical design
+94,Fleet Leasing Management,Financial & Commercial,Lease,FleetAsset; CostCenter; Supplier,Tenant; UserAccount; OrgUnit; Location; AuditEntry,Proposed logical design
+95,Fleet Contract Management,Financial & Commercial,FleetContract,FleetAsset; CostCenter; Supplier,Tenant; UserAccount; OrgUnit; Location; AuditEntry,Proposed logical design
+96,Fleet Vendor Management,Financial & Commercial,Supplier,FleetAsset; CostCenter,Tenant; UserAccount; OrgUnit; Location; AuditEntry,Proposed logical design
+97,Fleet Expense Management,Financial & Commercial,FleetExpense,FleetAsset; CostCenter; Supplier,Tenant; UserAccount; OrgUnit; Location; AuditEntry,Proposed logical design
+98,Fleet Chargeback Management,Financial & Commercial,Chargeback,FleetAsset; CostCenter; Supplier,Tenant; UserAccount; OrgUnit; Location; AuditEntry,Proposed logical design
+99,Fleet Financial Reporting,Financial & Commercial,Report,FleetAsset; CostCenter; Supplier,Tenant; UserAccount; OrgUnit; Location; AuditEntry,Proposed logical design
+100,Fleet Investment Optimization,Financial & Commercial,InvestmentEvaluation,FleetAsset; CostCenter; Supplier,Tenant; UserAccount; OrgUnit; Location; AuditEntry,Proposed logical design
