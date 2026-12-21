@@ -44,7 +44,6 @@
 
 | Interface ID | Direction | Connected value stream | Exchanged business object | Mechanism | Frequency | Accountable role | Failure handling | Status |
 |---|---|---|---|---|---|---|---|---|
-
 | IF-001-002 | Outbound | [Fleet Demand Planning](../../01_Fleet_Strategy_and_Planning/VS-002_Fleet_Demand_Planning/VS-002_Fleet_Demand_Planning.md) (VS-002) | Fleet Strategy Management status and evidence | Event/API or controlled handoff | On state change | Fleet domain owner | Validate payload, retry, audit | Proposed |
 | IF-001-003 | Outbound | [Fleet Capacity Planning](../../01_Fleet_Strategy_and_Planning/VS-003_Fleet_Capacity_Planning/VS-003_Fleet_Capacity_Planning.md) (VS-003) | Fleet Strategy Management status and evidence | Event/API or controlled handoff | On state change | Fleet domain owner | Validate payload, retry, audit | Proposed |
 | IF-001-004 | Outbound | [Fleet Investment Planning](../../01_Fleet_Strategy_and_Planning/VS-004_Fleet_Investment_Planning/VS-004_Fleet_Investment_Planning.md) (VS-004) | Fleet Strategy Management status and evidence | Event/API or controlled handoff | On state change | Fleet domain owner | Validate payload, retry, audit | Proposed |
