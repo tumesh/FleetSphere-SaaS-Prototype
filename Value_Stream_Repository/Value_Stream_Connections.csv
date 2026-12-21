@@ -1,0 +1,321 @@
+Producer ID,Producer,Consumer ID,Consumer,Status
+VS-001,Fleet Strategy Management,VS-002,Fleet Demand Planning,Proposed; validation required
+VS-001,Fleet Strategy Management,VS-003,Fleet Capacity Planning,Proposed; validation required
+VS-001,Fleet Strategy Management,VS-004,Fleet Investment Planning,Proposed; validation required
+VS-001,Fleet Strategy Management,VS-005,Fleet Budget Management,Proposed; validation required
+VS-001,Fleet Strategy Management,VS-006,Fleet Lifecycle Planning,Proposed; validation required
+VS-001,Fleet Strategy Management,VS-007,Fleet Sustainability Planning,Proposed; validation required
+VS-001,Fleet Strategy Management,VS-008,Fleet Technology Planning,Proposed; validation required
+VS-001,Fleet Strategy Management,VS-009,Vehicle Procurement,Proposed; validation required
+VS-001,Fleet Strategy Management,VS-010,Equipment Procurement,Proposed; validation required
+VS-001,Fleet Strategy Management,VS-011,Vehicle Onboarding,Proposed; validation required
+VS-001,Fleet Strategy Management,VS-012,Fleet Asset Registration,Proposed; validation required
+VS-001,Fleet Strategy Management,VS-013,Vehicle Configuration Management,Proposed; validation required
+VS-001,Fleet Strategy Management,VS-014,Vehicle Assignment Management,Proposed; validation required
+VS-001,Fleet Strategy Management,VS-015,Fleet Asset Lifecycle Management,Proposed; validation required
+VS-001,Fleet Strategy Management,VS-016,Fleet Replacement Management,Proposed; validation required
+VS-001,Fleet Strategy Management,VS-017,Fleet Disposal Management,Proposed; validation required
+VS-001,Fleet Strategy Management,VS-018,Fleet Asset Valuation,Proposed; validation required
+VS-002,Fleet Demand Planning,VS-009,Vehicle Procurement,Proposed; validation required
+VS-003,Fleet Capacity Planning,VS-009,Vehicle Procurement,Proposed; validation required
+VS-004,Fleet Investment Planning,VS-009,Vehicle Procurement,Proposed; validation required
+VS-005,Fleet Budget Management,VS-009,Vehicle Procurement,Proposed; validation required
+VS-006,Fleet Lifecycle Planning,VS-009,Vehicle Procurement,Proposed; validation required
+VS-007,Fleet Sustainability Planning,VS-009,Vehicle Procurement,Proposed; validation required
+VS-008,Fleet Technology Planning,VS-009,Vehicle Procurement,Proposed; validation required
+VS-009,Vehicle Procurement,VS-010,Equipment Procurement,Proposed; validation required
+VS-009,Vehicle Procurement,VS-011,Vehicle Onboarding,Proposed; validation required
+VS-009,Vehicle Procurement,VS-012,Fleet Asset Registration,Proposed; validation required
+VS-009,Vehicle Procurement,VS-013,Vehicle Configuration Management,Proposed; validation required
+VS-009,Vehicle Procurement,VS-014,Vehicle Assignment Management,Proposed; validation required
+VS-009,Vehicle Procurement,VS-015,Fleet Asset Lifecycle Management,Proposed; validation required
+VS-009,Vehicle Procurement,VS-016,Fleet Replacement Management,Proposed; validation required
+VS-009,Vehicle Procurement,VS-017,Fleet Disposal Management,Proposed; validation required
+VS-009,Vehicle Procurement,VS-018,Fleet Asset Valuation,Proposed; validation required
+VS-009,Vehicle Procurement,VS-019,Fleet Operations Management,Proposed; validation required
+VS-009,Vehicle Procurement,VS-020,Vehicle Dispatch Management,Proposed; validation required
+VS-009,Vehicle Procurement,VS-021,Route Planning and Optimization,Proposed; validation required
+VS-009,Vehicle Procurement,VS-022,Vehicle Scheduling,Proposed; validation required
+VS-009,Vehicle Procurement,VS-023,Real-Time Fleet Monitoring,Proposed; validation required
+VS-009,Vehicle Procurement,VS-024,Vehicle Location Tracking,Proposed; validation required
+VS-009,Vehicle Procurement,VS-025,Geofencing Management,Proposed; validation required
+VS-009,Vehicle Procurement,VS-026,Trip Management,Proposed; validation required
+VS-009,Vehicle Procurement,VS-027,Fleet Utilization Management,Proposed; validation required
+VS-009,Vehicle Procurement,VS-028,Fleet Availability Management,Proposed; validation required
+VS-009,Vehicle Procurement,VS-029,Mobile Workforce Coordination,Proposed; validation required
+VS-009,Vehicle Procurement,VS-030,Fleet Productivity Optimization,Proposed; validation required
+VS-010,Equipment Procurement,VS-019,Fleet Operations Management,Proposed; validation required
+VS-011,Vehicle Onboarding,VS-012,Fleet Asset Registration,Proposed; validation required
+VS-011,Vehicle Onboarding,VS-019,Fleet Operations Management,Proposed; validation required
+VS-012,Fleet Asset Registration,VS-014,Vehicle Assignment Management,Proposed; validation required
+VS-012,Fleet Asset Registration,VS-019,Fleet Operations Management,Proposed; validation required
+VS-013,Vehicle Configuration Management,VS-019,Fleet Operations Management,Proposed; validation required
+VS-014,Vehicle Assignment Management,VS-019,Fleet Operations Management,Proposed; validation required
+VS-015,Fleet Asset Lifecycle Management,VS-019,Fleet Operations Management,Proposed; validation required
+VS-015,Fleet Asset Lifecycle Management,VS-031,Preventive Maintenance Management,Proposed; validation required
+VS-016,Fleet Replacement Management,VS-019,Fleet Operations Management,Proposed; validation required
+VS-017,Fleet Disposal Management,VS-019,Fleet Operations Management,Proposed; validation required
+VS-018,Fleet Asset Valuation,VS-019,Fleet Operations Management,Proposed; validation required
+VS-019,Fleet Operations Management,VS-020,Vehicle Dispatch Management,Proposed; validation required
+VS-019,Fleet Operations Management,VS-021,Route Planning and Optimization,Proposed; validation required
+VS-019,Fleet Operations Management,VS-022,Vehicle Scheduling,Proposed; validation required
+VS-019,Fleet Operations Management,VS-023,Real-Time Fleet Monitoring,Proposed; validation required
+VS-019,Fleet Operations Management,VS-024,Vehicle Location Tracking,Proposed; validation required
+VS-019,Fleet Operations Management,VS-025,Geofencing Management,Proposed; validation required
+VS-019,Fleet Operations Management,VS-026,Trip Management,Proposed; validation required
+VS-019,Fleet Operations Management,VS-027,Fleet Utilization Management,Proposed; validation required
+VS-019,Fleet Operations Management,VS-028,Fleet Availability Management,Proposed; validation required
+VS-019,Fleet Operations Management,VS-029,Mobile Workforce Coordination,Proposed; validation required
+VS-019,Fleet Operations Management,VS-030,Fleet Productivity Optimization,Proposed; validation required
+VS-019,Fleet Operations Management,VS-031,Preventive Maintenance Management,Proposed; validation required
+VS-019,Fleet Operations Management,VS-032,Predictive Maintenance Management,Proposed; validation required
+VS-019,Fleet Operations Management,VS-033,Corrective Maintenance Management,Proposed; validation required
+VS-019,Fleet Operations Management,VS-034,Vehicle Inspection Management,Proposed; validation required
+VS-019,Fleet Operations Management,VS-035,Maintenance Work Order Management,Proposed; validation required
+VS-019,Fleet Operations Management,VS-036,Vehicle Diagnostics Management,Proposed; validation required
+VS-019,Fleet Operations Management,VS-037,Maintenance Scheduling,Proposed; validation required
+VS-019,Fleet Operations Management,VS-038,Parts and Inventory Management,Proposed; validation required
+VS-019,Fleet Operations Management,VS-039,Maintenance Cost Management,Proposed; validation required
+VS-019,Fleet Operations Management,VS-040,Warranty Management,Proposed; validation required
+VS-019,Fleet Operations Management,VS-041,Vehicle Reliability Management,Proposed; validation required
+VS-019,Fleet Operations Management,VS-042,Breakdown and Roadside Assistance Management,Proposed; validation required
+VS-020,Vehicle Dispatch Management,VS-022,Vehicle Scheduling,Proposed; validation required
+VS-020,Vehicle Dispatch Management,VS-031,Preventive Maintenance Management,Proposed; validation required
+VS-021,Route Planning and Optimization,VS-031,Preventive Maintenance Management,Proposed; validation required
+VS-021,Route Planning and Optimization,VS-055,Fuel Consumption Management,Proposed; validation required
+VS-022,Vehicle Scheduling,VS-023,Real-Time Fleet Monitoring,Proposed; validation required
+VS-022,Vehicle Scheduling,VS-031,Preventive Maintenance Management,Proposed; validation required
+VS-023,Real-Time Fleet Monitoring,VS-024,Vehicle Location Tracking,Proposed; validation required
+VS-023,Real-Time Fleet Monitoring,VS-031,Preventive Maintenance Management,Proposed; validation required
+VS-024,Vehicle Location Tracking,VS-026,Trip Management,Proposed; validation required
+VS-024,Vehicle Location Tracking,VS-031,Preventive Maintenance Management,Proposed; validation required
+VS-025,Geofencing Management,VS-031,Preventive Maintenance Management,Proposed; validation required
+VS-026,Trip Management,VS-027,Fleet Utilization Management,Proposed; validation required
+VS-026,Trip Management,VS-031,Preventive Maintenance Management,Proposed; validation required
+VS-026,Trip Management,VS-046,Driver Behavior Monitoring,Proposed; validation required
+VS-026,Trip Management,VS-055,Fuel Consumption Management,Proposed; validation required
+VS-027,Fleet Utilization Management,VS-031,Preventive Maintenance Management,Proposed; validation required
+VS-027,Fleet Utilization Management,VS-075,Fleet Performance Analytics,Proposed; validation required
+VS-028,Fleet Availability Management,VS-031,Preventive Maintenance Management,Proposed; validation required
+VS-029,Mobile Workforce Coordination,VS-031,Preventive Maintenance Management,Proposed; validation required
+VS-030,Fleet Productivity Optimization,VS-031,Preventive Maintenance Management,Proposed; validation required
+VS-031,Preventive Maintenance Management,VS-032,Predictive Maintenance Management,Proposed; validation required
+VS-031,Preventive Maintenance Management,VS-033,Corrective Maintenance Management,Proposed; validation required
+VS-031,Preventive Maintenance Management,VS-034,Vehicle Inspection Management,Proposed; validation required
+VS-031,Preventive Maintenance Management,VS-035,Maintenance Work Order Management,Proposed; validation required
+VS-031,Preventive Maintenance Management,VS-036,Vehicle Diagnostics Management,Proposed; validation required
+VS-031,Preventive Maintenance Management,VS-037,Maintenance Scheduling,Proposed; validation required
+VS-031,Preventive Maintenance Management,VS-038,Parts and Inventory Management,Proposed; validation required
+VS-031,Preventive Maintenance Management,VS-039,Maintenance Cost Management,Proposed; validation required
+VS-031,Preventive Maintenance Management,VS-040,Warranty Management,Proposed; validation required
+VS-031,Preventive Maintenance Management,VS-041,Vehicle Reliability Management,Proposed; validation required
+VS-031,Preventive Maintenance Management,VS-042,Breakdown and Roadside Assistance Management,Proposed; validation required
+VS-031,Preventive Maintenance Management,VS-043,Driver Lifecycle Management,Proposed; validation required
+VS-031,Preventive Maintenance Management,VS-044,Driver Qualification Management,Proposed; validation required
+VS-031,Preventive Maintenance Management,VS-045,Driver Assignment Management,Proposed; validation required
+VS-031,Preventive Maintenance Management,VS-046,Driver Behavior Monitoring,Proposed; validation required
+VS-031,Preventive Maintenance Management,VS-047,Driver Safety Management,Proposed; validation required
+VS-031,Preventive Maintenance Management,VS-048,Driver Coaching and Training,Proposed; validation required
+VS-031,Preventive Maintenance Management,VS-049,Driver Performance Monitoring,Proposed; validation required
+VS-031,Preventive Maintenance Management,VS-050,Fatigue and Hours-of-Service Management,Proposed; validation required
+VS-031,Preventive Maintenance Management,VS-051,Driver Incident Management,Proposed; validation required
+VS-031,Preventive Maintenance Management,VS-052,Driver Recognition and Incentive Management,Proposed; validation required
+VS-031,Preventive Maintenance Management,VS-053,Video Safety Monitoring,Proposed; validation required
+VS-031,Preventive Maintenance Management,VS-054,Collision Detection and Response,Proposed; validation required
+VS-032,Predictive Maintenance Management,VS-043,Driver Lifecycle Management,Proposed; validation required
+VS-033,Corrective Maintenance Management,VS-043,Driver Lifecycle Management,Proposed; validation required
+VS-034,Vehicle Inspection Management,VS-035,Maintenance Work Order Management,Proposed; validation required
+VS-034,Vehicle Inspection Management,VS-043,Driver Lifecycle Management,Proposed; validation required
+VS-034,Vehicle Inspection Management,VS-065,Fleet Regulatory Compliance Management,Proposed; validation required
+VS-035,Maintenance Work Order Management,VS-028,Fleet Availability Management,Proposed; validation required
+VS-035,Maintenance Work Order Management,VS-039,Maintenance Cost Management,Proposed; validation required
+VS-035,Maintenance Work Order Management,VS-043,Driver Lifecycle Management,Proposed; validation required
+VS-036,Vehicle Diagnostics Management,VS-032,Predictive Maintenance Management,Proposed; validation required
+VS-036,Vehicle Diagnostics Management,VS-035,Maintenance Work Order Management,Proposed; validation required
+VS-036,Vehicle Diagnostics Management,VS-043,Driver Lifecycle Management,Proposed; validation required
+VS-037,Maintenance Scheduling,VS-043,Driver Lifecycle Management,Proposed; validation required
+VS-038,Parts and Inventory Management,VS-035,Maintenance Work Order Management,Proposed; validation required
+VS-038,Parts and Inventory Management,VS-043,Driver Lifecycle Management,Proposed; validation required
+VS-039,Maintenance Cost Management,VS-043,Driver Lifecycle Management,Proposed; validation required
+VS-040,Warranty Management,VS-043,Driver Lifecycle Management,Proposed; validation required
+VS-041,Vehicle Reliability Management,VS-043,Driver Lifecycle Management,Proposed; validation required
+VS-042,Breakdown and Roadside Assistance Management,VS-043,Driver Lifecycle Management,Proposed; validation required
+VS-043,Driver Lifecycle Management,VS-044,Driver Qualification Management,Proposed; validation required
+VS-043,Driver Lifecycle Management,VS-045,Driver Assignment Management,Proposed; validation required
+VS-043,Driver Lifecycle Management,VS-046,Driver Behavior Monitoring,Proposed; validation required
+VS-043,Driver Lifecycle Management,VS-047,Driver Safety Management,Proposed; validation required
+VS-043,Driver Lifecycle Management,VS-048,Driver Coaching and Training,Proposed; validation required
+VS-043,Driver Lifecycle Management,VS-049,Driver Performance Monitoring,Proposed; validation required
+VS-043,Driver Lifecycle Management,VS-050,Fatigue and Hours-of-Service Management,Proposed; validation required
+VS-043,Driver Lifecycle Management,VS-051,Driver Incident Management,Proposed; validation required
+VS-043,Driver Lifecycle Management,VS-052,Driver Recognition and Incentive Management,Proposed; validation required
+VS-043,Driver Lifecycle Management,VS-053,Video Safety Monitoring,Proposed; validation required
+VS-043,Driver Lifecycle Management,VS-054,Collision Detection and Response,Proposed; validation required
+VS-043,Driver Lifecycle Management,VS-055,Fuel Consumption Management,Proposed; validation required
+VS-043,Driver Lifecycle Management,VS-056,Fuel Cost Management,Proposed; validation required
+VS-043,Driver Lifecycle Management,VS-057,Fuel Card Management,Proposed; validation required
+VS-043,Driver Lifecycle Management,VS-058,Fuel Fraud Detection,Proposed; validation required
+VS-043,Driver Lifecycle Management,VS-059,Idling Management,Proposed; validation required
+VS-043,Driver Lifecycle Management,VS-060,Fleet Emissions Management,Proposed; validation required
+VS-043,Driver Lifecycle Management,VS-061,Fleet Electrification Management,Proposed; validation required
+VS-043,Driver Lifecycle Management,VS-062,EV Charging Management,Proposed; validation required
+VS-043,Driver Lifecycle Management,VS-063,EV Battery Health Management,Proposed; validation required
+VS-043,Driver Lifecycle Management,VS-064,Energy Efficiency Optimization,Proposed; validation required
+VS-044,Driver Qualification Management,VS-045,Driver Assignment Management,Proposed; validation required
+VS-044,Driver Qualification Management,VS-055,Fuel Consumption Management,Proposed; validation required
+VS-045,Driver Assignment Management,VS-020,Vehicle Dispatch Management,Proposed; validation required
+VS-045,Driver Assignment Management,VS-055,Fuel Consumption Management,Proposed; validation required
+VS-046,Driver Behavior Monitoring,VS-047,Driver Safety Management,Proposed; validation required
+VS-046,Driver Behavior Monitoring,VS-055,Fuel Consumption Management,Proposed; validation required
+VS-047,Driver Safety Management,VS-048,Driver Coaching and Training,Proposed; validation required
+VS-047,Driver Safety Management,VS-055,Fuel Consumption Management,Proposed; validation required
+VS-048,Driver Coaching and Training,VS-055,Fuel Consumption Management,Proposed; validation required
+VS-049,Driver Performance Monitoring,VS-055,Fuel Consumption Management,Proposed; validation required
+VS-050,Fatigue and Hours-of-Service Management,VS-055,Fuel Consumption Management,Proposed; validation required
+VS-050,Fatigue and Hours-of-Service Management,VS-065,Fleet Regulatory Compliance Management,Proposed; validation required
+VS-051,Driver Incident Management,VS-055,Fuel Consumption Management,Proposed; validation required
+VS-051,Driver Incident Management,VS-071,Incident Investigation Management,Proposed; validation required
+VS-052,Driver Recognition and Incentive Management,VS-055,Fuel Consumption Management,Proposed; validation required
+VS-053,Video Safety Monitoring,VS-051,Driver Incident Management,Proposed; validation required
+VS-053,Video Safety Monitoring,VS-055,Fuel Consumption Management,Proposed; validation required
+VS-054,Collision Detection and Response,VS-051,Driver Incident Management,Proposed; validation required
+VS-054,Collision Detection and Response,VS-055,Fuel Consumption Management,Proposed; validation required
+VS-055,Fuel Consumption Management,VS-056,Fuel Cost Management,Proposed; validation required
+VS-055,Fuel Consumption Management,VS-057,Fuel Card Management,Proposed; validation required
+VS-055,Fuel Consumption Management,VS-058,Fuel Fraud Detection,Proposed; validation required
+VS-055,Fuel Consumption Management,VS-059,Idling Management,Proposed; validation required
+VS-055,Fuel Consumption Management,VS-060,Fleet Emissions Management,Proposed; validation required
+VS-055,Fuel Consumption Management,VS-061,Fleet Electrification Management,Proposed; validation required
+VS-055,Fuel Consumption Management,VS-062,EV Charging Management,Proposed; validation required
+VS-055,Fuel Consumption Management,VS-063,EV Battery Health Management,Proposed; validation required
+VS-055,Fuel Consumption Management,VS-064,Energy Efficiency Optimization,Proposed; validation required
+VS-055,Fuel Consumption Management,VS-065,Fleet Regulatory Compliance Management,Proposed; validation required
+VS-055,Fuel Consumption Management,VS-066,Electronic Logging Device Management,Proposed; validation required
+VS-055,Fuel Consumption Management,VS-067,Vehicle Certification Management,Proposed; validation required
+VS-055,Fuel Consumption Management,VS-068,Fleet Insurance Management,Proposed; validation required
+VS-055,Fuel Consumption Management,VS-069,Fleet Risk Management,Proposed; validation required
+VS-055,Fuel Consumption Management,VS-070,Fleet Audit Management,Proposed; validation required
+VS-055,Fuel Consumption Management,VS-071,Incident Investigation Management,Proposed; validation required
+VS-055,Fuel Consumption Management,VS-072,Claims Management,Proposed; validation required
+VS-055,Fuel Consumption Management,VS-073,Fleet Policy Management,Proposed; validation required
+VS-055,Fuel Consumption Management,VS-074,Fleet Data Governance,Proposed; validation required
+VS-056,Fuel Cost Management,VS-065,Fleet Regulatory Compliance Management,Proposed; validation required
+VS-057,Fuel Card Management,VS-058,Fuel Fraud Detection,Proposed; validation required
+VS-057,Fuel Card Management,VS-065,Fleet Regulatory Compliance Management,Proposed; validation required
+VS-058,Fuel Fraud Detection,VS-065,Fleet Regulatory Compliance Management,Proposed; validation required
+VS-059,Idling Management,VS-060,Fleet Emissions Management,Proposed; validation required
+VS-059,Idling Management,VS-065,Fleet Regulatory Compliance Management,Proposed; validation required
+VS-060,Fleet Emissions Management,VS-065,Fleet Regulatory Compliance Management,Proposed; validation required
+VS-060,Fleet Emissions Management,VS-083,Fleet Reporting Management,Proposed; validation required
+VS-061,Fleet Electrification Management,VS-062,EV Charging Management,Proposed; validation required
+VS-061,Fleet Electrification Management,VS-065,Fleet Regulatory Compliance Management,Proposed; validation required
+VS-062,EV Charging Management,VS-063,EV Battery Health Management,Proposed; validation required
+VS-062,EV Charging Management,VS-065,Fleet Regulatory Compliance Management,Proposed; validation required
+VS-063,EV Battery Health Management,VS-065,Fleet Regulatory Compliance Management,Proposed; validation required
+VS-064,Energy Efficiency Optimization,VS-060,Fleet Emissions Management,Proposed; validation required
+VS-064,Energy Efficiency Optimization,VS-065,Fleet Regulatory Compliance Management,Proposed; validation required
+VS-065,Fleet Regulatory Compliance Management,VS-066,Electronic Logging Device Management,Proposed; validation required
+VS-065,Fleet Regulatory Compliance Management,VS-067,Vehicle Certification Management,Proposed; validation required
+VS-065,Fleet Regulatory Compliance Management,VS-068,Fleet Insurance Management,Proposed; validation required
+VS-065,Fleet Regulatory Compliance Management,VS-069,Fleet Risk Management,Proposed; validation required
+VS-065,Fleet Regulatory Compliance Management,VS-070,Fleet Audit Management,Proposed; validation required
+VS-065,Fleet Regulatory Compliance Management,VS-071,Incident Investigation Management,Proposed; validation required
+VS-065,Fleet Regulatory Compliance Management,VS-072,Claims Management,Proposed; validation required
+VS-065,Fleet Regulatory Compliance Management,VS-073,Fleet Policy Management,Proposed; validation required
+VS-065,Fleet Regulatory Compliance Management,VS-074,Fleet Data Governance,Proposed; validation required
+VS-065,Fleet Regulatory Compliance Management,VS-075,Fleet Performance Analytics,Proposed; validation required
+VS-065,Fleet Regulatory Compliance Management,VS-076,Fleet KPI Management,Proposed; validation required
+VS-065,Fleet Regulatory Compliance Management,VS-077,Fleet Cost Analytics,Proposed; validation required
+VS-065,Fleet Regulatory Compliance Management,VS-078,Vehicle Utilization Analytics,Proposed; validation required
+VS-065,Fleet Regulatory Compliance Management,VS-079,Driver Safety Analytics,Proposed; validation required
+VS-065,Fleet Regulatory Compliance Management,VS-080,Maintenance Analytics,Proposed; validation required
+VS-065,Fleet Regulatory Compliance Management,VS-081,Predictive Fleet Analytics,Proposed; validation required
+VS-065,Fleet Regulatory Compliance Management,VS-082,Fleet Benchmarking,Proposed; validation required
+VS-065,Fleet Regulatory Compliance Management,VS-083,Fleet Reporting Management,Proposed; validation required
+VS-065,Fleet Regulatory Compliance Management,VS-084,Fleet Decision Intelligence,Proposed; validation required
+VS-066,Electronic Logging Device Management,VS-065,Fleet Regulatory Compliance Management,Proposed; validation required
+VS-066,Electronic Logging Device Management,VS-075,Fleet Performance Analytics,Proposed; validation required
+VS-067,Vehicle Certification Management,VS-075,Fleet Performance Analytics,Proposed; validation required
+VS-068,Fleet Insurance Management,VS-075,Fleet Performance Analytics,Proposed; validation required
+VS-069,Fleet Risk Management,VS-070,Fleet Audit Management,Proposed; validation required
+VS-069,Fleet Risk Management,VS-075,Fleet Performance Analytics,Proposed; validation required
+VS-070,Fleet Audit Management,VS-072,Claims Management,Proposed; validation required
+VS-070,Fleet Audit Management,VS-075,Fleet Performance Analytics,Proposed; validation required
+VS-071,Incident Investigation Management,VS-072,Claims Management,Proposed; validation required
+VS-071,Incident Investigation Management,VS-075,Fleet Performance Analytics,Proposed; validation required
+VS-072,Claims Management,VS-075,Fleet Performance Analytics,Proposed; validation required
+VS-073,Fleet Policy Management,VS-075,Fleet Performance Analytics,Proposed; validation required
+VS-074,Fleet Data Governance,VS-075,Fleet Performance Analytics,Proposed; validation required
+VS-074,Fleet Data Governance,VS-087,Fleet Data Integration,Proposed; validation required
+VS-075,Fleet Performance Analytics,VS-076,Fleet KPI Management,Proposed; validation required
+VS-075,Fleet Performance Analytics,VS-077,Fleet Cost Analytics,Proposed; validation required
+VS-075,Fleet Performance Analytics,VS-078,Vehicle Utilization Analytics,Proposed; validation required
+VS-075,Fleet Performance Analytics,VS-079,Driver Safety Analytics,Proposed; validation required
+VS-075,Fleet Performance Analytics,VS-080,Maintenance Analytics,Proposed; validation required
+VS-075,Fleet Performance Analytics,VS-081,Predictive Fleet Analytics,Proposed; validation required
+VS-075,Fleet Performance Analytics,VS-082,Fleet Benchmarking,Proposed; validation required
+VS-075,Fleet Performance Analytics,VS-083,Fleet Reporting Management,Proposed; validation required
+VS-075,Fleet Performance Analytics,VS-084,Fleet Decision Intelligence,Proposed; validation required
+VS-075,Fleet Performance Analytics,VS-085,Vehicle Telematics Management,Proposed; validation required
+VS-075,Fleet Performance Analytics,VS-086,IoT Device Management,Proposed; validation required
+VS-075,Fleet Performance Analytics,VS-087,Fleet Data Integration,Proposed; validation required
+VS-075,Fleet Performance Analytics,VS-088,Fleet API Management,Proposed; validation required
+VS-075,Fleet Performance Analytics,VS-089,Fleet Digital Twin Management,Proposed; validation required
+VS-075,Fleet Performance Analytics,VS-090,Fleet Event Monitoring,Proposed; validation required
+VS-075,Fleet Performance Analytics,VS-091,Fleet Automation Management,Proposed; validation required
+VS-075,Fleet Performance Analytics,VS-092,Fleet Data Platform Management,Proposed; validation required
+VS-076,Fleet KPI Management,VS-083,Fleet Reporting Management,Proposed; validation required
+VS-076,Fleet KPI Management,VS-085,Vehicle Telematics Management,Proposed; validation required
+VS-077,Fleet Cost Analytics,VS-085,Vehicle Telematics Management,Proposed; validation required
+VS-078,Vehicle Utilization Analytics,VS-085,Vehicle Telematics Management,Proposed; validation required
+VS-078,Vehicle Utilization Analytics,VS-100,Fleet Investment Optimization,Proposed; validation required
+VS-079,Driver Safety Analytics,VS-085,Vehicle Telematics Management,Proposed; validation required
+VS-080,Maintenance Analytics,VS-032,Predictive Maintenance Management,Proposed; validation required
+VS-080,Maintenance Analytics,VS-085,Vehicle Telematics Management,Proposed; validation required
+VS-081,Predictive Fleet Analytics,VS-084,Fleet Decision Intelligence,Proposed; validation required
+VS-081,Predictive Fleet Analytics,VS-085,Vehicle Telematics Management,Proposed; validation required
+VS-082,Fleet Benchmarking,VS-085,Vehicle Telematics Management,Proposed; validation required
+VS-083,Fleet Reporting Management,VS-085,Vehicle Telematics Management,Proposed; validation required
+VS-083,Fleet Reporting Management,VS-099,Fleet Financial Reporting,Proposed; validation required
+VS-084,Fleet Decision Intelligence,VS-085,Vehicle Telematics Management,Proposed; validation required
+VS-085,Vehicle Telematics Management,VS-086,IoT Device Management,Proposed; validation required
+VS-085,Vehicle Telematics Management,VS-087,Fleet Data Integration,Proposed; validation required
+VS-085,Vehicle Telematics Management,VS-088,Fleet API Management,Proposed; validation required
+VS-085,Vehicle Telematics Management,VS-089,Fleet Digital Twin Management,Proposed; validation required
+VS-085,Vehicle Telematics Management,VS-090,Fleet Event Monitoring,Proposed; validation required
+VS-085,Vehicle Telematics Management,VS-091,Fleet Automation Management,Proposed; validation required
+VS-085,Vehicle Telematics Management,VS-092,Fleet Data Platform Management,Proposed; validation required
+VS-085,Vehicle Telematics Management,VS-093,Fleet Total Cost of Ownership Management,Proposed; validation required
+VS-085,Vehicle Telematics Management,VS-094,Fleet Leasing Management,Proposed; validation required
+VS-085,Vehicle Telematics Management,VS-095,Fleet Contract Management,Proposed; validation required
+VS-085,Vehicle Telematics Management,VS-096,Fleet Vendor Management,Proposed; validation required
+VS-085,Vehicle Telematics Management,VS-097,Fleet Expense Management,Proposed; validation required
+VS-085,Vehicle Telematics Management,VS-098,Fleet Chargeback Management,Proposed; validation required
+VS-085,Vehicle Telematics Management,VS-099,Fleet Financial Reporting,Proposed; validation required
+VS-085,Vehicle Telematics Management,VS-100,Fleet Investment Optimization,Proposed; validation required
+VS-086,IoT Device Management,VS-085,Vehicle Telematics Management,Proposed; validation required
+VS-086,IoT Device Management,VS-093,Fleet Total Cost of Ownership Management,Proposed; validation required
+VS-087,Fleet Data Integration,VS-075,Fleet Performance Analytics,Proposed; validation required
+VS-087,Fleet Data Integration,VS-093,Fleet Total Cost of Ownership Management,Proposed; validation required
+VS-088,Fleet API Management,VS-087,Fleet Data Integration,Proposed; validation required
+VS-088,Fleet API Management,VS-093,Fleet Total Cost of Ownership Management,Proposed; validation required
+VS-089,Fleet Digital Twin Management,VS-085,Vehicle Telematics Management,Proposed; validation required
+VS-089,Fleet Digital Twin Management,VS-093,Fleet Total Cost of Ownership Management,Proposed; validation required
+VS-090,Fleet Event Monitoring,VS-091,Fleet Automation Management,Proposed; validation required
+VS-090,Fleet Event Monitoring,VS-093,Fleet Total Cost of Ownership Management,Proposed; validation required
+VS-091,Fleet Automation Management,VS-087,Fleet Data Integration,Proposed; validation required
+VS-091,Fleet Automation Management,VS-093,Fleet Total Cost of Ownership Management,Proposed; validation required
+VS-092,Fleet Data Platform Management,VS-075,Fleet Performance Analytics,Proposed; validation required
+VS-092,Fleet Data Platform Management,VS-093,Fleet Total Cost of Ownership Management,Proposed; validation required
+VS-093,Fleet Total Cost of Ownership Management,VS-004,Fleet Investment Planning,Proposed; validation required
+VS-093,Fleet Total Cost of Ownership Management,VS-094,Fleet Leasing Management,Proposed; validation required
+VS-093,Fleet Total Cost of Ownership Management,VS-095,Fleet Contract Management,Proposed; validation required
+VS-093,Fleet Total Cost of Ownership Management,VS-096,Fleet Vendor Management,Proposed; validation required
+VS-093,Fleet Total Cost of Ownership Management,VS-097,Fleet Expense Management,Proposed; validation required
+VS-093,Fleet Total Cost of Ownership Management,VS-098,Fleet Chargeback Management,Proposed; validation required
+VS-093,Fleet Total Cost of Ownership Management,VS-099,Fleet Financial Reporting,Proposed; validation required
+VS-093,Fleet Total Cost of Ownership Management,VS-100,Fleet Investment Optimization,Proposed; validation required
+VS-095,Fleet Contract Management,VS-096,Fleet Vendor Management,Proposed; validation required
+VS-097,Fleet Expense Management,VS-098,Fleet Chargeback Management,Proposed; validation required
+VS-098,Fleet Chargeback Management,VS-099,Fleet Financial Reporting,Proposed; validation required
+VS-099,Fleet Financial Reporting,VS-084,Fleet Decision Intelligence,Proposed; validation required
